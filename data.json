@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 09:53:30",
+  "last_updated": "2026-11-28 19:35:11",
   "total_cases": 1827,
   "cases": {
     "19-RC-386928": {
@@ -78,7 +78,7 @@
       "union_counsel": [
         "Brady McGuire & Steinberg, P.C."
       ],
-      "case_page_fetched": "2026-11-17",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Jackson Lewis P.C."
       ]
@@ -203,7 +203,7 @@
       "union_counsel": [
         "Spear Wilderman, P.C."
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "08-RC-386788": {
       "case_number": "08-RC-386788",
@@ -289,7 +289,7 @@
       "union_counsel": [
         "Bowman Legal Services, LLC"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "June 11 2026"
     },
     "25-RC-386676": {
@@ -551,7 +551,7 @@
       "union_counsel": [
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "May 28 2026",
       "employer_counsel": [
         "Cozen O'Connor"
@@ -1014,7 +1014,7 @@
       "employer_counsel": [
         "The Bennett Law Firm, P.A."
       ],
-      "case_page_fetched": "2026-11-20"
+      "case_page_fetched": "2026-11-28"
     },
     "29-RM-386428": {
       "case_number": "29-RM-386428",
@@ -1667,7 +1667,7 @@
       "stage": "just_filed",
       "sector": "Other",
       "election_date": "JUNE 2 2026",
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "07-RC-386420": {
       "case_number": "07-RC-386420",
@@ -1723,7 +1723,7 @@
       "employer_counsel": [
         "Godfrey & Kahn, S.C."
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "10-RC-385942": {
       "case_number": "10-RC-385942",
@@ -1761,7 +1761,7 @@
         "McNees Wallace & Nurick, LLC",
         "McNees Wallace & Nurick LLC"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "29-RC-386045": {
       "case_number": "29-RC-386045",
@@ -11023,7 +11023,7 @@
       "union_counsel": [
         "Gladstein, Reif & Meginniss, LLP"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Capozzi Adler, P.C."
       ]
@@ -11064,7 +11064,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-11-20"
+      "case_page_fetched": "2026-11-28"
     },
     "25-RD-386827": {
       "case_number": "25-RD-386827",
@@ -11892,7 +11892,7 @@
       "union_counsel": [
         "The Law Offices of Leonard S. Sigall"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "27-RD-387246": {
       "case_number": "27-RD-387246",
@@ -13583,7 +13583,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-11-20",
+      "case_page_fetched": "2026-11-28",
       "election_date": "July 1 2026",
       "employer_counsel": [
         "NYU Langone Health"
@@ -14794,7 +14794,7 @@
       "union_counsel": [
         "Siegel LeWitter Malkani"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Sutter Health CPMC"
       ]
@@ -14852,7 +14852,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Faegre Drinker Biddle & Reath LLP"
       ],
@@ -15198,7 +15198,7 @@
       "union_counsel": [
         "Fennemore Craig, P.C."
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "18-RC-388594": {
       "case_number": "18-RC-388594",
@@ -15905,7 +15905,7 @@
       "union_counsel": [
         "NATIONAL RIGHT TO WORK LEGAL DEFENSE FOUNDATION, INC."
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "08-RC-389010": {
       "case_number": "08-RC-389010",
@@ -19845,7 +19845,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Miller Canfield"
       ]
@@ -20154,7 +20154,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "01-RC-391034": {
       "case_number": "01-RC-391034",
@@ -24133,7 +24133,7 @@
       "union_counsel": [
         "Spear Wilderman, P.C."
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "September 25 2026"
     },
     "14-RC-392987": {
@@ -24636,7 +24636,7 @@
       "union_counsel": [
         "Teamsters Local 745"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Harris Young Kayser LC"
       ]
@@ -26939,7 +26939,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Burr & Forman, LLP",
         "Burr & Forman LLP"
@@ -28462,7 +28462,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "October 16 2026",
       "union_counsel": [
         "Taft Stettinius & Hollister LLP"
@@ -29051,7 +29051,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "13-RC-395358": {
       "case_number": "13-RC-395358",
@@ -29165,7 +29165,7 @@
       "union_counsel": [
         "Wohlner Kaplon Cutler Halford Rosenfeld & Levy"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "October 14 2026"
     },
     "32-RC-395380": {
@@ -29290,7 +29290,7 @@
       "employer_counsel": [
         "Ogletree Deakins Nash Smoak & Stewart P.C."
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "32-RC-395439": {
       "case_number": "32-RC-395439",
@@ -30117,7 +30117,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Jackson Lewis, P.C."
       ]
@@ -30179,7 +30179,7 @@
       "employer_counsel": [
         "Student Transportation of America"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "19-RC-395941": {
       "case_number": "19-RC-395941",
@@ -30216,7 +30216,7 @@
       "union_counsel": [
         "Amalgamated Transit Union"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "27-RC-395994": {
       "case_number": "27-RC-395994",
@@ -30250,7 +30250,7 @@
       "union_counsel": [
         "SEIU Local 32BJ"
       ],
-      "case_page_fetched": "2026-11-17",
+      "case_page_fetched": "2026-11-28",
       "election_date": "November 02 2026",
       "employer_counsel": [
         "Law Offices of Michael J. Mauro"
@@ -30446,7 +30446,7 @@
       "union_counsel": [
         "Beeson Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "31-RD-396014": {
       "case_number": "31-RD-396014",
@@ -30653,7 +30653,7 @@
       "union_counsel": [
         "Fisher & Phillips LLP"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "06-RD-396134": {
       "case_number": "06-RD-396134",
@@ -30853,7 +30853,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Tycksen & Shattuck, L.C."
       ],
@@ -32149,7 +32149,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Holland & Hart, LLP"
       ]
@@ -32234,7 +32234,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
@@ -32472,7 +32472,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "02-RC-396885": {
       "case_number": "02-RC-396885",
@@ -33077,7 +33077,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Felhaber Larson"
       ]
@@ -33145,7 +33145,7 @@
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers, AFL-CIO"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "06-RD-397187": {
       "case_number": "06-RD-397187",
@@ -33788,7 +33788,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Fiddler Gonzalez & Rodriguez, P.S.C."
       ]
@@ -34756,7 +34756,7 @@
       "eligible_voters": 11,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "19-RC-397879": {
       "case_number": "19-RC-397879",
@@ -34896,7 +34896,7 @@
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers, AFL-CIO"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "20-RC-397913": {
       "case_number": "20-RC-397913",
@@ -34947,7 +34947,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "November 19 2026",
       "employer_counsel": [
         "ABM Industry Groups, LLC"
@@ -35417,7 +35417,7 @@
       "union_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "19-RD-398149": {
       "case_number": "19-RD-398149",
@@ -35758,7 +35758,7 @@
       "union_counsel": [
         "International Chemical Workers Union Council of UFCW, AFL-CIO"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "28-RC-398338": {
       "case_number": "28-RC-398338",
@@ -36456,7 +36456,7 @@
       "union_counsel": [
         "Amalgamated Transit Union, AFL-CIO"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28"
     },
     "20-RC-398715": {
       "case_number": "20-RC-398715",
@@ -36515,7 +36515,8 @@
       "union_counsel": [
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-11-17"
+      "case_page_fetched": "2026-11-28",
+      "election_date": "December 03 2026"
     },
     "19-RC-398759": {
       "case_number": "19-RC-398759",
@@ -36675,7 +36676,7 @@
       "eligible_voters": 7,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-17",
+      "case_page_fetched": "2026-11-28",
       "employer_counsel": [
         "Ford & Harrison, LLP"
       ]
@@ -36946,7 +36947,7 @@
       "union_counsel": [
         "Beins, Axelrod & Keating, P.C"
       ],
-      "case_page_fetched": "2026-11-24",
+      "case_page_fetched": "2026-11-28",
       "election_date": "December 15 2026"
     },
     "10-RC-399052": {
@@ -37582,7 +37583,7 @@
       "employer_counsel": [
         "Ogletree Deakins"
       ],
-      "case_page_fetched": "2026-11-24"
+      "case_page_fetched": "2026-11-28"
     },
     "07-RC-399484": {
       "case_number": "07-RC-399484",
@@ -37914,7 +37915,15 @@
       "region": "Region 04, Philadelphia, Pennsylvania",
       "eligible_voters": 7,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Faegre Drinker & Reath LLP",
+        "Faegre Drinker Biddle and Reath LLP"
+      ],
+      "union_counsel": [
+        "Willig, Williams & Davidson"
+      ],
+      "case_page_fetched": "2026-11-28"
     },
     "07-RC-399675": {
       "case_number": "07-RC-399675",
@@ -38001,7 +38010,15 @@
       "region": "Region 21, Los Angeles, California",
       "eligible_voters": 7,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Seyfarth Shaw, LLP",
+        "Seyfarth Shaw LLP"
+      ],
+      "union_counsel": [
+        "Fern Steiner Law, APC"
+      ],
+      "case_page_fetched": "2026-11-28"
     },
     "01-RC-399632": {
       "case_number": "01-RC-399632",
