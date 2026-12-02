@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02 14:22:00",
-  "total_cases": 1843,
+  "last_updated": "2026-12-02 17:18:44",
+  "total_cases": 1848,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -155,7 +155,7 @@
       "employer_counsel": [
         "Ogletree Deakins Nash Smoak & Stewart, PC"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-02",
       "election_date": "June 11 2026",
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers"
@@ -1051,7 +1051,7 @@
       "union_counsel": [
         "Harshman Wannemacher Tipton & Lipperman"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-02"
     },
     "04-RC-386203": {
       "case_number": "04-RC-386203",
@@ -1706,7 +1706,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-02"
     },
     "18-RC-386086": {
       "case_number": "18-RC-386086",
@@ -11433,7 +11433,7 @@
       "union_counsel": [
         "Keating, Muething, & Klecamp, P.L.L."
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "19-RC-384772": {
       "case_number": "19-RC-384772",
@@ -11606,7 +11606,7 @@
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers, District Lodge W24"
       ],
-      "case_page_fetched": "2026-11-26",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Honigman LLP"
       ]
@@ -11757,7 +11757,7 @@
       "employer_counsel": [
         "Jones Day"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "32-RD-387173": {
       "case_number": "32-RD-387173",
@@ -11806,7 +11806,7 @@
       "union_counsel": [
         "Krakow, Souris & Landry"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "ArentFox Schiff LLP"
       ]
@@ -13002,7 +13002,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Dunlap Bennett & Ludwig, PLLC",
         "Dunlap, Bennett & Ludwig"
@@ -13097,7 +13097,7 @@
       "eligible_voters": 18,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -15274,7 +15274,7 @@
       "union_counsel": [
         "Deats, Durst & Owen, PLLC"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "10-RC-388635": {
       "case_number": "10-RC-388635",
@@ -15440,7 +15440,7 @@
       "union_counsel": [
         "O'DONOGHUE & O'DONOGHUE LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -16705,7 +16705,7 @@
       "eligible_voters": 19,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "07-RC-389335": {
       "case_number": "07-RC-389335",
@@ -16827,7 +16827,7 @@
       "union_counsel": [
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "29-RC-389380": {
       "case_number": "29-RC-389380",
@@ -18780,7 +18780,7 @@
       "union_counsel": [
         "Blank Rome LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "15-RC-390308": {
       "case_number": "15-RC-390308",
@@ -19316,7 +19316,7 @@
       "union_counsel": [
         "Harter Secrest & Emery LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "election_date": "July 28 2026"
     },
     "10-RC-390592": {
@@ -19831,7 +19831,7 @@
       "eligible_voters": 22,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "07-RC-390740": {
       "case_number": "07-RC-390740",
@@ -20728,7 +20728,7 @@
       "union_counsel": [
         "Fox Rothschild LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "04-RD-391343": {
       "case_number": "04-RD-391343",
@@ -25721,7 +25721,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Dykema"
       ],
@@ -27830,7 +27830,7 @@
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich, LLP",
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Jackson Lewis LLP"
       ]
@@ -28111,7 +28111,7 @@
       "union_counsel": [
         "Fox Rothschild LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "19-RC-394914": {
       "case_number": "19-RC-394914",
@@ -28903,7 +28903,7 @@
       "employer_counsel": [
         "Greenberg Traurig, LLP"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-02"
     },
     "20-RC-395256": {
       "case_number": "20-RC-395256",
@@ -29453,7 +29453,7 @@
       "union_counsel": [
         "Jubelirer, Pass and Intrieri"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "election_date": "October 21 2026"
     },
     "32-RC-395573": {
@@ -29474,7 +29474,7 @@
       "union_counsel": [
         "Law Office of Robert S. Giolito, PC"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "04-RC-395593": {
       "case_number": "04-RC-395593",
@@ -29868,7 +29868,7 @@
         "Littler Mendelson, P.C.",
         "Littler Mendelson P.C."
       ],
-      "case_page_fetched": "2026-11-26",
+      "case_page_fetched": "2026-12-02",
       "union_counsel": [
         "Streepy Law, PLLC"
       ]
@@ -30731,7 +30731,7 @@
       "union_counsel": [
         "National Right to Work Foundation"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-02"
     },
     "19-RC-396138": {
       "case_number": "19-RC-396138",
@@ -31170,7 +31170,7 @@
       "union_counsel": [
         "Meyer, Suozzi, English and Klein, PC"
       ],
-      "case_page_fetched": "2026-11-26"
+      "case_page_fetched": "2026-12-02"
     },
     "22-RC-396449": {
       "case_number": "22-RC-396449",
@@ -31190,7 +31190,7 @@
       "union_counsel": [
         "Meyer, Suozzi, English and Klein, PC"
       ],
-      "case_page_fetched": "2026-11-26"
+      "case_page_fetched": "2026-12-02"
     },
     "18-RC-396423": {
       "case_number": "18-RC-396423",
@@ -31662,7 +31662,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-26"
+      "case_page_fetched": "2026-12-02"
     },
     "21-RC-396630": {
       "case_number": "21-RC-396630",
@@ -32570,7 +32570,7 @@
       "union_counsel": [
         "Rothman Rocco LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "08-RC-396922": {
       "case_number": "08-RC-396922",
@@ -33644,21 +33644,24 @@
       "employer": "First Student, Inc.",
       "case_url": "https://www.nlrb.gov/case/14-RC-397485",
       "case_type": "RC",
+      "tally_date": "2026-12-17",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-20",
       "status": "Open",
       "location": "Belton, MO",
       "region": "Region 14, Saint Louis, Missouri",
       "eligible_voters": 105,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Blake & Uhlig, P.A."
-      ],
-      "case_page_fetched": "2026-12-01",
-      "employer_counsel": [
-        "First Student"
-      ],
-      "election_date": "November 17 2026"
+      "votes_against": 17,
+      "ballots_counted": 65,
+      "void_ballots": 0,
+      "votes_for": 48,
+      "union": "International Brotherhood of Teamsters Local Union No. 838",
+      "union_to_certify": "International Brotherhood of Teamsters Local Union No. 838",
+      "unit_description": "Included: All full-time and part-time regular drivers and monitors employed by the\nEmployer from its facility located at 19620 Harrelson, Belton, Missouri.\nExcluded: Dispatchers, office clerical employees, professional employees, confidential\nemployees, guards, and supervisors as defined in the Act, and all other employees.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     },
     "09-RC-397478": {
       "case_number": "09-RC-397478",
@@ -34043,7 +34046,7 @@
       "union_counsel": [
         "Ballard Spahr LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "10-RC-397594": {
       "case_number": "10-RC-397594",
@@ -35765,7 +35768,7 @@
       "union_counsel": [
         "Segal Roitman LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "02-RM-398316": {
       "case_number": "02-RM-398316",
@@ -35864,7 +35867,7 @@
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "union_counsel": [
         "Barnard Iglitzin & Lavitt LLP"
       ]
@@ -36177,21 +36180,27 @@
     },
     "06-RC-398548": {
       "case_number": "06-RC-398548",
-      "employer": "First Student (Chartiers Valley)",
+      "employer": "First Student, Inc.",
       "case_url": "https://www.nlrb.gov/case/06-RC-398548",
       "case_type": "RC",
+      "tally_date": "2026-12-01",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-04",
       "status": "Open",
       "location": "Bridgeville, PA",
       "region": "Region 06, Pittsburgh, Pennsylvania",
-      "eligible_voters": 34,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Jubelirer, Pass & Intrieri, P.C."
-      ],
-      "case_page_fetched": "2026-11-30",
-      "election_date": "December 01 2026"
+      "eligible_voters": 54,
+      "votes_against": 4,
+      "ballots_counted": 36,
+      "void_ballots": 0,
+      "votes_for": 32,
+      "union": "General Teamsters, Chauffeurs, and Helpers Local 249 a/w International Brotherhood of Teamsters",
+      "union_to_certify": "General Teamsters, Chauffeurs, and Helpers Local 249 a/w International Brotherhood of Teamsters",
+      "unit_description": "Included: All full-time and part-time bus drivers, van drivers, and monitors employed at the Employer\u2019s Bridgeville, PA facility.\n\nExcluded: all office clerical employees, managers, dispatchers, confidential employees guards, and professional employees, and supervisors as defined by the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     },
     "06-RC-398546": {
       "case_number": "06-RC-398546",
@@ -36313,7 +36322,7 @@
       "union_counsel": [
         "Communications Workers of America, AFL-CIO"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "election_date": "December 10 2026"
     },
     "08-RC-398691": {
@@ -36589,7 +36598,7 @@
       "union_counsel": [
         "Barnard Iglitzin & Lavitt LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Seyfarth Shaw LLP"
       ]
@@ -36612,7 +36621,7 @@
       "union_counsel": [
         "Law Office of Florice Hoffman"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-02"
     },
     "28-RC-398755": {
       "case_number": "28-RC-398755",
@@ -36924,7 +36933,7 @@
         "Gregory Moore Brooks Clark & Helton, PC",
         "International Union, Security, Police and Fire Professionals of America (SPFPA)"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Brown Gaines LLC"
       ]
@@ -37118,7 +37127,7 @@
       "union_counsel": [
         "Bowman Legal Services, LLC"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Sutton and Associates, P.C."
       ]
@@ -38062,7 +38071,7 @@
       "union_counsel": [
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-11-26",
+      "case_page_fetched": "2026-12-02",
       "employer_counsel": [
         "Rogers Behavioral Health"
       ]
@@ -38293,7 +38302,10 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-26"
+      "case_page_fetched": "2026-12-02",
+      "employer_counsel": [
+        "McMahon Berger"
+      ]
     },
     "15-RC-399895": {
       "case_number": "15-RC-399895",
@@ -38705,7 +38717,8 @@
       "region": "Region 02, New York, New York",
       "eligible_voters": 21,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "case_page_fetched": "2026-12-02"
     },
     "04-RC-400235": {
       "case_number": "04-RC-400235",
@@ -38753,7 +38766,7 @@
     },
     "27-RC-400253": {
       "case_number": "27-RC-400253",
-      "employer": "Safehouse Progressive Alliance for Nonviolence",
+      "employer": "Safehouse Progressive Alliance for Nonviolence, Inc.",
       "case_url": "https://www.nlrb.gov/case/27-RC-400253",
       "case_type": "RC",
       "date_filed": "2026-12-01",
@@ -38762,7 +38775,8 @@
       "region": "Region 27, Denver, Colorado",
       "eligible_voters": 23,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "case_page_fetched": "2026-12-02"
     },
     "10-RC-400282": {
       "case_number": "10-RC-400282",
@@ -38788,7 +38802,11 @@
       "region": "Region 02, New York, New York",
       "eligible_voters": 17,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "union_counsel": [
+        "Franczek P.C."
+      ],
+      "case_page_fetched": "2026-12-02"
     },
     "02-RC-400270": {
       "case_number": "02-RC-400270",
@@ -38801,11 +38819,15 @@
       "region": "Region 02, New York, New York",
       "eligible_voters": 17,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Franczek P.C."
+      ],
+      "case_page_fetched": "2026-12-02"
     },
     "05-RC-400254": {
       "case_number": "05-RC-400254",
-      "employer": "VeraData Holdings LLC dba Teal Media",
+      "employer": "VeraData Holdings LLC d/b/a Teal Media",
       "case_url": "https://www.nlrb.gov/case/05-RC-400254",
       "case_type": "RC",
       "date_filed": "2026-11-30",
@@ -38894,6 +38916,76 @@
       "stage": "just_filed",
       "sector": "Other",
       "case_page_fetched": "2026-12-02"
+    },
+    "04-RC-400350": {
+      "case_number": "04-RC-400350",
+      "employer": "Starbucks Corporation",
+      "case_url": "https://www.nlrb.gov/case/04-RC-400350",
+      "case_type": "RC",
+      "date_filed": "2026-12-02",
+      "status": "Open",
+      "location": "Wilmington, DE",
+      "region": "Region 04, Philadelphia, Pennsylvania",
+      "eligible_voters": 14,
+      "stage": "just_filed",
+      "sector": "Other"
+    },
+    "14-RC-400339": {
+      "case_number": "14-RC-400339",
+      "employer": "Animal Protective Association of Missouri (APA)",
+      "case_url": "https://www.nlrb.gov/case/14-RC-400339",
+      "case_type": "RC",
+      "date_filed": "2026-12-01",
+      "status": "Open",
+      "location": "Brentwood, MO",
+      "region": "Region 14, Saint Louis, Missouri",
+      "eligible_voters": 43,
+      "stage": "just_filed",
+      "sector": "Security & Public Safety",
+      "union_counsel": [
+        "International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW)"
+      ],
+      "case_page_fetched": "2026-12-02"
+    },
+    "08-RC-400365": {
+      "case_number": "08-RC-400365",
+      "employer": "Chenega Global Protection, LLC",
+      "case_url": "https://www.nlrb.gov/case/08-RC-400365",
+      "case_type": "RC",
+      "date_filed": "2026-12-01",
+      "status": "Open",
+      "location": "Sandusky, OH",
+      "region": "Region 08, Cleveland, Ohio",
+      "eligible_voters": 15,
+      "stage": "just_filed",
+      "sector": "Other"
+    },
+    "07-RC-400372": {
+      "case_number": "07-RC-400372",
+      "employer": "VHS Children's Hospital of Michigan, Inc.",
+      "case_url": "https://www.nlrb.gov/case/07-RC-400372",
+      "case_type": "RC",
+      "date_filed": "2026-12-01",
+      "status": "Open",
+      "location": "Detroit, MI",
+      "region": "Region 07, Detroit, Michigan",
+      "eligible_voters": 925,
+      "stage": "just_filed",
+      "sector": "Healthcare",
+      "case_page_fetched": "2026-12-02"
+    },
+    "02-RC-400363": {
+      "case_number": "02-RC-400363",
+      "employer": "Blue Bottle Coffee",
+      "case_url": "https://www.nlrb.gov/case/02-RC-400363",
+      "case_type": "RC",
+      "date_filed": "2026-12-01",
+      "status": "Open",
+      "location": "Manhattan, NY",
+      "region": "Region 02, New York, New York",
+      "eligible_voters": 10,
+      "stage": "just_filed",
+      "sector": "Other"
     }
   }
 }
