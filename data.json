@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04 11:02:28",
-  "total_cases": 1867,
+  "last_updated": "2026-12-04 20:22:14",
+  "total_cases": 1876,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -223,7 +223,7 @@
       "union_counsel": [
         "Doll, Jansen & Ford"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "04-RC-386651": {
       "case_number": "04-RC-386651",
@@ -1496,7 +1496,7 @@
         "O\u2019Brien, Belland & Bushinsky, LLC",
         "O'Brien, Belland & Bushinsky, LLC"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "18-RC-386245": {
       "case_number": "18-RC-386245",
@@ -1517,7 +1517,7 @@
       "union_counsel": [
         "Soldon McCoy"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "18-RC-386209": {
       "case_number": "18-RC-386209",
@@ -2131,7 +2131,7 @@
       "union_counsel": [
         "Barnard Iglitzin & Lavitt LLP"
       ],
-      "case_page_fetched": "2026-11-30"
+      "case_page_fetched": "2026-12-04"
     },
     "02-RC-385839": {
       "case_number": "02-RC-385839",
@@ -11867,7 +11867,7 @@
       "union_counsel": [
         "Perera & Fedele"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ],
@@ -12899,7 +12899,7 @@
       "union_counsel": [
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "19-RC-384759": {
       "case_number": "19-RC-384759",
@@ -13891,7 +13891,7 @@
       "union_counsel": [
         "McKanna Bishop Joffe"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "CDR Labor Law, LLC"
       ]
@@ -15383,7 +15383,7 @@
       "union_counsel": [
         "Deats, Durst & Owen, PLLC"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "20-RC-388707": {
       "case_number": "20-RC-388707",
@@ -16166,7 +16166,7 @@
         "O'Donoghue & O'Donoghue LLP",
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-11-30",
+      "case_page_fetched": "2026-12-04",
       "election_date": "July 31 2026",
       "employer_counsel": [
         "Miller Canfield Paddock & Stone, PLC",
@@ -16296,7 +16296,7 @@
       "union_counsel": [
         "Spivak Lipton LLP"
       ],
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Venable LLP",
         "Venable, LLP"
@@ -17507,7 +17507,7 @@
       "employer_counsel": [
         "Greenberg Traurig, LLP"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "03-RD-389607": {
       "case_number": "03-RD-389607",
@@ -17927,7 +17927,7 @@
       "union_counsel": [
         "Kauff McGuire & Margolis, LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "32-RC-389895": {
       "case_number": "32-RC-389895",
@@ -19097,7 +19097,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Louis A. Falcone Attorney at Law"
       ]
@@ -19654,7 +19654,7 @@
       "union_counsel": [
         "Quinn, Connor, Weaver, Davies and Rouco LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Littler Mendelson, PC",
         "Littler Mendelson, P.C."
@@ -23330,7 +23330,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "election_date": "SEPTEMBER 17 2026"
     },
     "31-RC-392541": {
@@ -24741,7 +24741,7 @@
       "union_counsel": [
         "Hoffman & Dao LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C."
       ]
@@ -26252,7 +26252,7 @@
       "union_counsel": [
         "Spear Wilderman, P.C."
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "election_date": "October 06 2026"
     },
     "03-RC-393884": {
@@ -27443,7 +27443,7 @@
       "eligible_voters": 30,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-30",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Michael Best & Friedrich LLP"
       ],
@@ -27502,7 +27502,7 @@
         "Jones Day",
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "03-RC-394511": {
       "case_number": "03-RC-394511",
@@ -28463,7 +28463,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "election_date": "October 16 2026",
       "union_counsel": [
         "Taft Stettinius & Hollister LLP"
@@ -28994,7 +28994,7 @@
       "union_counsel": [
         "Gursky, Wiens and Shanley"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "15-RC-395319": {
       "case_number": "15-RC-395319",
@@ -29499,7 +29499,7 @@
       "union_counsel": [
         "Spear Wilderman, P.C."
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "election_date": "October 23 2026"
     },
     "04-RC-395600": {
@@ -29529,11 +29529,11 @@
       "employer": "Logan Operator, LLC d/b/a Fountain View at Logan Square",
       "case_url": "https://www.nlrb.gov/case/04-RC-395591",
       "case_type": "RC",
-      "tally_date": "2026-11-04",
+      "tally_date": "2026-12-04",
       "tally_type": "Initial",
-      "ballot_type": "Single Labor Organization",
+      "ballot_type": "Revised Single Labor Org",
       "date_filed": "2026-09-23",
-      "status": "Open",
+      "status": "Closed",
       "location": "Philadelphia, PA",
       "region": "Region 04, Philadelphia, Pennsylvania",
       "eligible_voters": 6,
@@ -29542,9 +29542,10 @@
       "void_ballots": 0,
       "votes_for": 2,
       "union": "District 1199C, National Union of Hospital and Health Care Employees, AFSCME, AFL-CIO",
+      "union_to_certify": "District 1199C, National Union of Hospital and Health Care Employees, AFSCME, AFL-CIO",
       "unit_description": "Included: All full-time and regular part-time Receptionists employed by the Employer at its 2 Franklin Town Boulevard, Philadelphia, Pennsylvania facility. \n\nExcluded: All other employees, professional employees, office clerical employees, management employees, guards, and supervisors as defined in the Act.\n\nIf a majority of valid ballots are cast for District 1199C, National Union of Hospital and Health Care Employees, AFSCME, AFL-CIO, they will be taken to have indicated the employees\u2019 desire to be included in the existing unit of all full-time and regular part-time non-professional employees, including Nurses\u2019 Aides, Food Service Employees, Housekeeping/Laundry Employees, Maintenance Employees, Unit Clerks, Activity Aides, and Inventory Clerks  employed by the Employer at its 2 Franklin Town Boulevard, Philadelphia, Pennsylvania facility, currently represented by District 1199C, National Union of Hospital and Health Care Employees, AFSCME, AFL-CIO. If a majority of valid ballots are not cast for representation, they will be taken to have indicated the employees\u2019 desire to remain unrepresented.",
       "outcome": "union_won",
-      "stage": "tally_issued",
+      "stage": "certified",
       "sector": "Healthcare"
     },
     "02-RC-395587": {
@@ -30860,7 +30861,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Tycksen & Shattuck, L.C."
       ],
@@ -31647,7 +31648,7 @@
       "eligible_voters": 30,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-30",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Collazo Concepci\u00f3n and Collazo"
       ],
@@ -32166,7 +32167,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Holland & Hart, LLP"
       ]
@@ -32251,7 +32252,7 @@
       "eligible_voters": 12,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
@@ -32806,7 +32807,7 @@
       "union_counsel": [
         "Segal Roitman LLP"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "19-RC-397053": {
       "case_number": "19-RC-397053",
@@ -32892,45 +32893,51 @@
     },
     "32-RC-397071": {
       "case_number": "32-RC-397071",
-      "employer": "Williams Tank Lines",
+      "employer": "Williams Tank Lines LLC",
       "case_url": "https://www.nlrb.gov/case/32-RC-397071",
       "case_type": "RC",
+      "tally_date": "2026-12-04",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-14",
       "status": "Open",
       "location": "Fresno, CA",
       "region": "Region 32, Oakland, California",
-      "eligible_voters": 54,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Beeson, Tayer & Bodine"
-      ],
-      "case_page_fetched": "2026-12-03",
-      "employer_counsel": [
-        "Fisher & Phillips, LLP",
-        "Fisher Phillips LLP"
-      ]
+      "eligible_voters": 55,
+      "votes_against": 18,
+      "ballots_counted": 49,
+      "void_ballots": 0,
+      "votes_for": 31,
+      "union": "Teamsters Local 431",
+      "union_to_certify": "Teamsters Local 431",
+      "unit_description": "All full-time and regular part-time commercial drivers and mechanics employed by or from the Employer\u2019s facility located at 4260 S. Orange Ave., Fresno, CA 93725, excluding all other employees, managers, site utility attendants, confidential employees, office clerical employees, guards, and supervisors as defined by the Act.\n\nOthers permitted to vote: The parties have agreed that dispatchers may vote in the election, but their ballots will be challenged since their eligibility has not been resolved.  No decision has been made regarding whether the individuals in these classifications or groups are included in, or excluded from, the bargaining unit.  The eligibility or inclusion of these individuals will be resolved, if necessary, following the election.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     },
     "32-RC-397061": {
       "case_number": "32-RC-397061",
-      "employer": "Williams Tank Lines",
+      "employer": "Williams Tank Lines, LLC",
       "case_url": "https://www.nlrb.gov/case/32-RC-397061",
       "case_type": "RC",
+      "tally_date": "2026-12-03",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-14",
       "status": "Open",
       "location": "Stockton, CA",
       "region": "Region 32, Oakland, California",
-      "eligible_voters": 46,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Beeson, Tayer & Bodine"
-      ],
-      "case_page_fetched": "2026-12-03",
-      "employer_counsel": [
-        "Fisher & Phillips, LLP",
-        "Fisher Phillips LLP"
-      ]
+      "eligible_voters": 59,
+      "votes_against": 12,
+      "ballots_counted": 45,
+      "void_ballots": 0,
+      "votes_for": 33,
+      "union": "Teamsters Local 439",
+      "union_to_certify": "Teamsters Local 439",
+      "unit_description": "All full-time and regular part-time commercial drivers and mechanics employed by or from the Employer\u2019s facility located at 1477 Tillie Lewis Dr., Stockton, CA 95206; excluding all other employees, managers, utility attendants, confidential employees, office clerical employees, guards, and supervisors as defined by the Act.\n\nOthers permitted to vote: The parties have agreed that dispatchers may vote in the election, but their ballots will be challenged since their eligibility has not been resolved.  No decision has been made regarding whether the individuals in these classifications or groups are included in, or excluded from, the bargaining unit.  The eligibility or inclusion of these individuals will be resolved, if necessary, following the election.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     },
     "19-RC-364995": {
       "case_number": "19-RC-364995",
@@ -35643,7 +35650,7 @@
       "eligible_voters": 13,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-11-27",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Beckemeier LeMoine Law"
       ]
@@ -35952,25 +35959,27 @@
     },
     "10-RC-398410": {
       "case_number": "10-RC-398410",
-      "employer": "Alamo Drafthouse Cinemas, LLC",
+      "employer": "Alamo Intermediate II Holdings, LLC dba Alamo Drafthouse",
       "case_url": "https://www.nlrb.gov/case/10-RC-398410",
       "case_type": "RC",
+      "tally_date": "2026-12-03",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-03",
       "status": "Open",
       "location": "Raleigh, NC",
       "region": "Region 10, Atlanta, Georgia",
-      "eligible_voters": 77,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Jackson Lewis, P.C.",
-        "Jackson Lewis P.C."
-      ],
-      "case_page_fetched": "2026-12-03",
-      "election_date": "December 3 2026",
-      "union_counsel": [
-        "Quinn, Connor, Weaver, Davies & Rouco"
-      ]
+      "eligible_voters": 84,
+      "votes_against": 44,
+      "ballots_counted": 73,
+      "void_ballots": 0,
+      "votes_for": 29,
+      "union": "IATSE Local 417",
+      "union_to_certify": "IATSE Local 417",
+      "unit_description": "Included: All full-time and regular part-time Concierges, Kitchen Production Crew, Support Crew, Greet Crew, Bar Production Crew, Specialty Bartender, and Key Hourlies employed by the Employer at its Raleigh, North Carolina facility.\nExcluded: All other employees, office clerical employees, professional employees,\nmanagers, guards and supervisors as defined in the Act.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Hospitality & Food Service"
     },
     "32-RC-398436": {
       "case_number": "32-RC-398436",
@@ -36283,7 +36292,7 @@
         "Arnold & Porter",
         "Providence Health and Services"
       ],
-      "case_page_fetched": "2026-11-27"
+      "case_page_fetched": "2026-12-04"
     },
     "07-RC-358624": {
       "case_number": "07-RC-358624",
@@ -36772,7 +36781,7 @@
       "union_counsel": [
         "O'Brien Belland Bushinsky"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "election_date": "December 04 2026"
     },
     "12-RC-398837": {
@@ -36996,7 +37005,7 @@
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart PC"
       ],
-      "case_page_fetched": "2026-11-28"
+      "case_page_fetched": "2026-12-04"
     },
     "09-RC-398932": {
       "case_number": "09-RC-398932",
@@ -37773,7 +37782,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-11-28",
+      "case_page_fetched": "2026-12-04",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C."
       ]
@@ -38769,7 +38778,11 @@
       "region": "Region 18, Minneapolis, Minnesota",
       "eligible_voters": 13,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Ford Harrison, LLP"
+      ],
+      "case_page_fetched": "2026-12-04"
     },
     "02-RC-400211": {
       "case_number": "02-RC-400211",
@@ -38924,7 +38937,8 @@
       "region": "Region 01, Boston, Massachusetts",
       "eligible_voters": 13,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "case_page_fetched": "2026-12-04"
     },
     "20-RC-400289": {
       "case_number": "20-RC-400289",
@@ -39001,7 +39015,14 @@
       "region": "Region 04, Philadelphia, Pennsylvania",
       "eligible_voters": 14,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Littler Mendelson, P.C."
+      ],
+      "union_counsel": [
+        "James & Hoffman, P.C."
+      ],
+      "case_page_fetched": "2026-12-04"
     },
     "14-RC-400339": {
       "case_number": "14-RC-400339",
@@ -39093,7 +39114,14 @@
       "region": "Region 32, Oakland, California",
       "eligible_voters": 13,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Lockheed Martin Corporation"
+      ],
+      "union_counsel": [
+        "Weinberg, Roger & Rosenfeld"
+      ],
+      "case_page_fetched": "2026-12-04"
     },
     "32-RC-400429": {
       "case_number": "32-RC-400429",
@@ -39106,7 +39134,11 @@
       "region": "Region 32, Oakland, California",
       "eligible_voters": 20,
       "stage": "just_filed",
-      "sector": "Healthcare"
+      "sector": "Healthcare",
+      "union_counsel": [
+        "Weinberg, Roger & Rosenfeld"
+      ],
+      "case_page_fetched": "2026-12-04"
     },
     "19-RC-400433": {
       "case_number": "19-RC-400433",
@@ -39214,6 +39246,9 @@
       "eligible_voters": 42,
       "stage": "just_filed",
       "sector": "Other",
+      "employer_counsel": [
+        "Ogletree, Deakins, Nash, Smoak & Stewart, P.C."
+      ],
       "case_page_fetched": "2026-12-04"
     },
     "10-RC-400441": {
@@ -39227,7 +39262,11 @@
       "region": "Region 10, Atlanta, Georgia",
       "eligible_voters": 16,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "union_counsel": [
+        "Patterson Harkavy LLP"
+      ],
+      "case_page_fetched": "2026-12-04"
     },
     "16-RC-399216": {
       "case_number": "16-RC-399216",
@@ -39369,7 +39408,167 @@
       "region": "Region 20, San Francisco, California",
       "eligible_voters": 13,
       "stage": "just_filed",
+      "sector": "Other",
+      "union_counsel": [
+        "Weinberg, Roger & Rosenfeld"
+      ],
+      "case_page_fetched": "2026-12-04"
+    },
+    "18-RC-400559": {
+      "case_number": "18-RC-400559",
+      "employer": "Wingra Leasing LLC",
+      "case_url": "https://www.nlrb.gov/case/18-RC-400559",
+      "case_type": "RC",
+      "date_filed": "2026-12-04",
+      "status": "Open",
+      "location": "Fitchburg, WI",
+      "region": "Region 18, Minneapolis, Minnesota",
+      "eligible_voters": 3,
+      "stage": "just_filed",
       "sector": "Other"
+    },
+    "13-RC-400573": {
+      "case_number": "13-RC-400573",
+      "employer": "Allied Plumbing Services, Inc.",
+      "case_url": "https://www.nlrb.gov/case/13-RC-400573",
+      "case_type": "RC",
+      "date_filed": "2026-12-04",
+      "status": "Open",
+      "location": "Griffith, IN",
+      "region": "Region 13, Chicago, Illinois",
+      "eligible_voters": 40,
+      "stage": "just_filed",
+      "sector": "Other",
+      "union_counsel": [
+        "O'Donoghue & O'Donoghue LLP"
+      ],
+      "case_page_fetched": "2026-12-04"
+    },
+    "02-RC-400542": {
+      "case_number": "02-RC-400542",
+      "employer": "MS NOW, LLC",
+      "case_url": "https://www.nlrb.gov/case/02-RC-400542",
+      "case_type": "RC",
+      "date_filed": "2026-12-03",
+      "status": "Open",
+      "location": "Manhattan, NY",
+      "region": "Region 02, New York, New York",
+      "eligible_voters": 50,
+      "stage": "just_filed",
+      "sector": "Other",
+      "case_page_fetched": "2026-12-04"
+    },
+    "10-RC-400537": {
+      "case_number": "10-RC-400537",
+      "employer": "OpTech Automotive",
+      "case_url": "https://www.nlrb.gov/case/10-RC-400537",
+      "case_type": "RC",
+      "date_filed": "2026-12-03",
+      "status": "Open",
+      "location": "Chattanooga, TN",
+      "region": "Region 10, Atlanta, Georgia",
+      "eligible_voters": 122,
+      "stage": "just_filed",
+      "sector": "Technology & Professional",
+      "union_counsel": [
+        "Godwin, Morris, Laurenzi, and Bloomfield, P.C."
+      ],
+      "case_page_fetched": "2026-12-04"
+    },
+    "19-RC-400577": {
+      "case_number": "19-RC-400577",
+      "employer": "Kaiser Foundation Health Plan of Washington",
+      "case_url": "https://www.nlrb.gov/case/19-RC-400577",
+      "case_type": "RC",
+      "date_filed": "2026-12-03",
+      "status": "Open",
+      "location": "Seattle, WA",
+      "region": "Region 19, Seattle, Washington",
+      "eligible_voters": 81,
+      "stage": "just_filed",
+      "sector": "Other",
+      "employer_counsel": [
+        "Kaiser Foundation Hospitals"
+      ],
+      "case_page_fetched": "2026-12-04"
+    },
+    "01-RC-400544": {
+      "case_number": "01-RC-400544",
+      "employer": "Specialty Transportation LLC",
+      "case_url": "https://www.nlrb.gov/case/01-RC-400544",
+      "case_type": "RC",
+      "date_filed": "2026-12-03",
+      "status": "Open",
+      "location": "Avon, CT",
+      "region": "Region 01, Boston, Massachusetts",
+      "eligible_voters": 36,
+      "stage": "just_filed",
+      "sector": "Transportation & Logistics",
+      "case_page_fetched": "2026-12-04"
+    },
+    "04-RC-400569": {
+      "case_number": "04-RC-400569",
+      "employer": "Hand and Stone Lacey",
+      "case_url": "https://www.nlrb.gov/case/04-RC-400569",
+      "case_type": "RC",
+      "date_filed": "2026-12-02",
+      "status": "Open",
+      "location": "Lacey, NJ",
+      "region": "Region 04, Philadelphia, Pennsylvania",
+      "eligible_voters": 21,
+      "stage": "just_filed",
+      "sector": "Other",
+      "union_counsel": [
+        "O'Brien, Belland & Bushinsky, LLC"
+      ],
+      "case_page_fetched": "2026-12-04"
+    },
+    "05-RC-375710": {
+      "case_number": "05-RC-375710",
+      "employer": "SpartanNash Associates, LLC",
+      "case_url": "https://www.nlrb.gov/case/05-RC-375710",
+      "case_type": "RC",
+      "tally_date": "2026-12-04",
+      "tally_type": "Rerun",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2025-11-25",
+      "status": "Open",
+      "location": "Severn, MD",
+      "region": "Region 05, Baltimore, Maryland",
+      "eligible_voters": 40,
+      "votes_against": 10,
+      "ballots_counted": 36,
+      "void_ballots": 0,
+      "votes_for": 26,
+      "union": "International Brotherhood of Teamsters, AFL-CIO, Local 570",
+      "union_to_certify": "International Brotherhood of Teamsters, AFL-CIO, Local 570",
+      "unit_description": "All full-time and regular part-time Drivers, including Drivers \u2013 Mileage and Drivers \u2013 Yard, and Transportation Coordinator at the Employer\u2019s facility located at 8024 Telegraph Road, Severn, Maryland, but excluding all other employees, Inventory, confidential employees, office clerical employees, managerial employees, guards, and supervisors as defined in the National Labor Relations Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Healthcare"
+    },
+    "07-RC-397548": {
+      "case_number": "07-RC-397548",
+      "employer": "Trio Community Meals",
+      "case_url": "https://www.nlrb.gov/case/07-RC-397548",
+      "case_type": "RC",
+      "tally_date": "2026-12-03",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2026-10-15",
+      "status": "Open",
+      "location": "Detroit, MI",
+      "region": "Region 07, Detroit, Michigan",
+      "eligible_voters": 37,
+      "votes_against": 7,
+      "ballots_counted": 27,
+      "void_ballots": 0,
+      "votes_for": 20,
+      "union": "Local 337, International Brotherhood of Teamsters (IBT)",
+      "union_to_certify": "Local 337, International Brotherhood of Teamsters (IBT)",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Social Services & Nonprofit"
     }
   }
 }
