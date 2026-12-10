@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10 10:14:25",
-  "total_cases": 1899,
+  "last_updated": "2026-12-10 16:28:38",
+  "total_cases": 1901,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -155,7 +155,7 @@
       "employer_counsel": [
         "Ogletree Deakins Nash Smoak & Stewart, PC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "June 11 2026",
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers"
@@ -1051,7 +1051,7 @@
       "union_counsel": [
         "Harshman Wannemacher Tipton & Lipperman"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "04-RC-386203": {
       "case_number": "04-RC-386203",
@@ -1713,7 +1713,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "18-RC-386086": {
       "case_number": "18-RC-386086",
@@ -2172,7 +2172,7 @@
       "employer_counsel": [
         "Keating, Muething, & Klecamp, P.L.L."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "31-RC-385793": {
       "case_number": "31-RC-385793",
@@ -11613,7 +11613,7 @@
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers, District Lodge W24"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Honigman LLP"
       ]
@@ -11813,7 +11813,7 @@
       "union_counsel": [
         "Krakow, Souris & Landry"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "ArentFox Schiff LLP"
       ]
@@ -12145,7 +12145,7 @@
       "union_counsel": [
         "Perera & Fedele"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ],
@@ -13009,7 +13009,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Dunlap Bennett & Ludwig, PLLC",
         "Dunlap, Bennett & Ludwig"
@@ -13401,7 +13401,7 @@
       "union_counsel": [
         "James & Hoffman, P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "13-RC-387787": {
       "case_number": "13-RC-387787",
@@ -13519,7 +13519,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Littler Mendelson P.C.",
         "Littler Mendelson, P.C."
@@ -14167,7 +14167,7 @@
       "union_counsel": [
         "Doll, Jansen & Ford"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "JULY 1 2026"
     },
     "02-RC-388070": {
@@ -14588,7 +14588,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Construction & Utilities",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Downs Rachlin Martin PLLC"
       ]
@@ -15448,7 +15448,7 @@
       "union_counsel": [
         "O'DONOGHUE & O'DONOGHUE LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -15995,7 +15995,7 @@
       "union_counsel": [
         "Rothman Rocco LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Kauff, McGuire & Margolis, LLP"
       ],
@@ -16287,7 +16287,7 @@
         "Stevens & Lee",
         "Stevens & Lee, P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "02-RC-389201": {
       "case_number": "02-RC-389201",
@@ -16412,7 +16412,7 @@
       "union_counsel": [
         "O\u2019Donoghue & O\u2019Donoghue LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "JULY 22 2026"
     },
     "01-RC-389264": {
@@ -16835,7 +16835,7 @@
       "union_counsel": [
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "29-RC-389380": {
       "case_number": "29-RC-389380",
@@ -17324,7 +17324,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "31-RC-389491": {
       "case_number": "31-RC-389491",
@@ -19620,7 +19620,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation, Inc."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -21221,7 +21221,7 @@
       "union_counsel": [
         "Deats, Durst & Owen, PLLC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 2 2026"
     },
     "04-RC-391531": {
@@ -21371,7 +21371,7 @@
       "union_counsel": [
         "Quinn, Connor, Weaver, Davies & Rouco LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "August 26 2026"
     },
     "14-RC-391610": {
@@ -21424,7 +21424,7 @@
       "eligible_voters": 17,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Akerman LLP"
       ],
@@ -21451,7 +21451,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "August 26 2026"
     },
     "01-RC-391656": {
@@ -22828,7 +22828,7 @@
       "union_counsel": [
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "SEPTEMBER 10 2026"
     },
     "21-RC-392258": {
@@ -23549,7 +23549,7 @@
       "employer_counsel": [
         "Jackson Lewis P.C."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 18 2026"
     },
     "05-RC-392565": {
@@ -25729,7 +25729,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Dykema"
       ],
@@ -27393,7 +27393,7 @@
       "employer_counsel": [
         "Constangy, Brooks, Smith & Prophete, LLP"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "19-RC-394440": {
       "case_number": "19-RC-394440",
@@ -27838,7 +27838,7 @@
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich, LLP",
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Jackson Lewis LLP"
       ]
@@ -28912,7 +28912,7 @@
       "employer_counsel": [
         "Greenberg Traurig, LLP"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "20-RC-395256": {
       "case_number": "20-RC-395256",
@@ -29883,7 +29883,7 @@
         "Littler Mendelson, P.C.",
         "Littler Mendelson P.C."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "union_counsel": [
         "Streepy Law, PLLC"
       ]
@@ -30747,7 +30747,7 @@
       "union_counsel": [
         "National Right to Work Foundation"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "19-RC-396138": {
       "case_number": "19-RC-396138",
@@ -31186,7 +31186,7 @@
       "union_counsel": [
         "Meyer, Suozzi, English and Klein, PC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "22-RC-396449": {
       "case_number": "22-RC-396449",
@@ -31206,7 +31206,7 @@
       "union_counsel": [
         "Meyer, Suozzi, English and Klein, PC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "18-RC-396423": {
       "case_number": "18-RC-396423",
@@ -31678,7 +31678,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "21-RC-396630": {
       "case_number": "21-RC-396630",
@@ -33281,7 +33281,7 @@
       "eligible_voters": 17,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "November 23 2026",
       "employer_counsel": [
         "Dickinson Wright PLLC"
@@ -35301,21 +35301,24 @@
       "employer": "Starbucks Corporation",
       "case_url": "https://www.nlrb.gov/case/13-RC-398033",
       "case_type": "RC",
+      "tally_date": "2026-12-08",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-28",
       "status": "Open",
       "location": "Chicago, IL",
       "region": "Region 13, Chicago, Illinois",
       "eligible_voters": 17,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Littler Mendelson, PC",
-        "Littler Mendelson, P.C."
-      ],
-      "union_counsel": [
-        "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP"
-      ],
-      "case_page_fetched": "2026-12-06"
+      "votes_against": 7,
+      "ballots_counted": 16,
+      "void_ballots": 0,
+      "votes_for": 9,
+      "union": "Chicago and Midwest Regional Joint Board, Workers United/SEIU",
+      "union_to_certify": "Chicago and Midwest Regional Joint Board, Workers United/SEIU",
+      "unit_description": "Included: All full-time and regular part-time Baristas and Shift Supervisors employed by the Employer at its facility currently located at 2754 N. Clark Street, Chicago, IL. \n\nExcluded: All store managers, assistant store managers, office clerical employees, confidential employees, managerial employees, professional employees, guards and supervisors as defined by the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Hospitality & Food Service"
     },
     "18-RC-398031": {
       "case_number": "18-RC-398031",
@@ -35422,14 +35425,24 @@
       "employer": "Innovative Consulting & Management Services, LLC",
       "case_url": "https://www.nlrb.gov/case/05-RC-398103",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-28",
       "status": "Open",
       "location": "Beltsville, MD",
       "region": "Region 05, Baltimore, Maryland",
-      "eligible_voters": 29,
-      "stage": "just_filed",
-      "sector": "Other",
-      "case_page_fetched": "2026-12-09"
+      "eligible_voters": 30,
+      "votes_against": 0,
+      "ballots_counted": 14,
+      "void_ballots": 3,
+      "votes_for": 14,
+      "union": "International Union of Operating Engineers, Local 99 a/w International Union of Operating Engineers, AFL-CIO",
+      "union_to_certify": "International Union of Operating Engineers, Local 99 a/w International Union of Operating Engineers, AFL-CIO",
+      "unit_description": "All full-time and regular part-time pipefitters, plumbers, generator mechanics, Lead HVAC mechanics, HVAC mechanics, steam fitters, electricians, maintenance mechanics, medium / high voltage linesmen, instrumentation and control panel technician, general utility mechanics, maintenance trades helpers, general maintenance workers, water treatment systems operators, wastewater treatment systems operators, MD grade 1 certified boiler plant operator, MD grade 1 boiler mechanic, MD grade 2 boiler mechanic, wastewater system superintendent, water system superintendent, fire alarm systems mechanic, CMMS clerk / administrative assistant employed by the Employer at the United States Department of Agriculture Beltsville Agricultural Research Center (USDA/BARC) currently located at 10300 Baltimore Ave., Beltsville, Maryland; but excluding preventative maintenance supervisors, office clerical employees, professional employees, confidential employees, managerial employees, guards, and supervisors as defined in the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Construction & Utilities"
     },
     "01-RC-398083": {
       "case_number": "01-RC-398083",
@@ -35446,7 +35459,7 @@
       "employer_counsel": [
         "Faegre Drinker Biddle & Reath LLP"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "28-RC-398104": {
       "case_number": "28-RC-398104",
@@ -36250,24 +36263,26 @@
     },
     "06-RC-398562": {
       "case_number": "06-RC-398562",
-      "employer": "Kennywood Park",
+      "employer": "Festiville Fun Parks, LLC d/b/a Kennywood",
       "case_url": "https://www.nlrb.gov/case/06-RC-398562",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-04",
       "status": "Open",
       "location": "West Mifflin, PA",
       "region": "Region 06, Pittsburgh, Pennsylvania",
-      "eligible_voters": 24,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Jubelirer, Pass & Intrieri, P.C."
-      ],
-      "case_page_fetched": "2026-12-09",
-      "employer_counsel": [
-        "Fisher & Phillips, LLP"
-      ],
-      "election_date": "December 09 2026"
+      "eligible_voters": 25,
+      "votes_against": 16,
+      "ballots_counted": 25,
+      "void_ballots": 0,
+      "votes_for": 9,
+      "union": "General Teamsters, Chauffeurs, and Helpers Local 249 a/w International Brotherhood of Teamsters",
+      "unit_description": "Included: All full-time and regular part-time ride maintenance mechanics and ride maintenance assistants employed at Kennywood Amusement Park in West Mifflin, Pennsylvania.\n\nExcluded: All other employees, grounds maintenance employees, plumbers, office clerical employees, managers, guards, and professional employees and supervisors as defined by the Act.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Construction & Utilities"
     },
     "06-RC-398548": {
       "case_number": "06-RC-398548",
@@ -36413,7 +36428,7 @@
       "union_counsel": [
         "Communications Workers of America, AFL-CIO"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "December 10 2026"
     },
     "08-RC-398691": {
@@ -36474,25 +36489,26 @@
     },
     "25-RC-398680": {
       "case_number": "25-RC-398680",
-      "employer": "TK Accelis Supply Chain Solutions USA, LLC",
+      "employer": "tk accelis Supply Chain Solutions USA, LLC",
       "case_url": "https://www.nlrb.gov/case/25-RC-398680",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-05",
       "status": "Open",
       "location": "Plainfield, IN",
       "region": "Region 25, Indianapolis, Indiana",
-      "eligible_voters": 83,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "United Automobile Aerospace and Agricultural Implement Workers of America, International Union UAW"
-      ],
-      "case_page_fetched": "2026-12-09",
-      "employer_counsel": [
-        "Seyfarth Shaw LLP",
-        "Seyfarth Shaw"
-      ],
-      "election_date": "December 09 2026"
+      "eligible_voters": 94,
+      "votes_against": 51,
+      "ballots_counted": 0,
+      "void_ballots": 79,
+      "votes_for": 28,
+      "union": "United Automobile Aerospace and Agricultural Implement Workers of America, International Union, UAW",
+      "unit_description": "Included: All full-time and regular part-time Warehouse Associates, Warehouse Team Leads, Branch Coordinators, Branch Trainers, Material Handlers, Maintenance Technicians, Shipping and Receiving Clerks, and Material Control Analysts employed by the Employer at its Plainfield, Indiana, facility. \n\nExcluded: All Customer Liaisons, confidential employees, professional employees, office clerical employees, managers, guards and supervisors as defined in the Act, and all other employees.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     },
     "29-RC-398664": {
       "case_number": "29-RC-398664",
@@ -36600,20 +36616,24 @@
       "employer": "Transdev Services, Inc. and its subsidiary Southwestern Virginia Transit Management",
       "case_url": "https://www.nlrb.gov/case/10-RC-398716",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-06",
       "status": "Open",
       "location": "Roanoke, VA",
       "region": "Region 10, Atlanta, Georgia",
       "eligible_voters": 7,
-      "stage": "just_filed",
-      "sector": "Healthcare",
-      "employer_counsel": [
-        "McMahon Berger, PC"
-      ],
-      "union_counsel": [
-        "Amalgamated Transit Union, AFL-CIO"
-      ],
-      "case_page_fetched": "2026-11-28"
+      "votes_against": 1,
+      "ballots_counted": 5,
+      "void_ballots": 0,
+      "votes_for": 4,
+      "union": "Amalgamated Transit Union, Local Union 1220, AFL-CIO/CLC, a/w Amalgamated Transit Union, AFL-CIO/CLC",
+      "union_to_certify": "Amalgamated Transit Union, Local Union 1220, AFL-CIO/CLC, a/w Amalgamated Transit Union, AFL-CIO/CLC",
+      "unit_description": "Included:\nAll full-time and regular part-time clerks, custodians, customer service, representatives, and lead customer service representatives.\n\nExcluded:\nAll other employees, all professional employees, managers, guards, and supervisors as defined in the act\n\nOthers permitted to vote:\nAt this time, no decision has been made regarding whether lead custodians are included in, or excluded from the bargaining unit, and individuals in those classifications may vote in the election but their ballots shall be challenged sice their eligibility has not been determined. The eligibility or inclusion of these individuals will be resolved, if necessary, following the election.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Healthcare"
     },
     "20-RC-398715": {
       "case_number": "20-RC-398715",
@@ -36713,7 +36733,7 @@
       "union_counsel": [
         "Law Office of Florice Hoffman"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "28-RC-398755": {
       "case_number": "28-RC-398755",
@@ -37228,7 +37248,7 @@
       "union_counsel": [
         "Bowman Legal Services, LLC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Sutton and Associates, P.C."
       ],
@@ -37863,7 +37883,7 @@
         "Quinn, Connor, Weaver, Davies and Rouco LLP",
         "Quinn, Connor, Weaver, Davies & Rouco"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "December 22 2026"
     },
     "07-RC-399480": {
@@ -38180,7 +38200,7 @@
       "union_counsel": [
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Rogers Behavioral Health"
       ]
@@ -38414,7 +38434,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "McMahon Berger"
       ],
@@ -38966,7 +38986,7 @@
       "union_counsel": [
         "Franczek P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "02-RC-400270": {
       "case_number": "02-RC-400270",
@@ -38983,7 +39003,7 @@
       "employer_counsel": [
         "Franczek P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "05-RC-400254": {
       "case_number": "05-RC-400254",
@@ -39802,7 +39822,14 @@
       "region": "Region 14, Saint Louis, Missouri",
       "eligible_voters": 16,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Littler Mendelson, P.C."
+      ],
+      "union_counsel": [
+        "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP"
+      ],
+      "case_page_fetched": "2026-12-10"
     },
     "09-RD-400730": {
       "case_number": "09-RD-400730",
@@ -39895,7 +39922,12 @@
       "region": "Region 01, Boston, Massachusetts",
       "eligible_voters": 17,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Barnes & Thornburgh LLP",
+        "Barnes & Thornbury LLP"
+      ],
+      "case_page_fetched": "2026-12-10"
     },
     "06-RC-400901": {
       "case_number": "06-RC-400901",
@@ -40019,7 +40051,14 @@
       "region": "Region 14, Saint Louis, Missouri",
       "eligible_voters": 17,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Littler Mendelson, P.C."
+      ],
+      "union_counsel": [
+        "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP"
+      ],
+      "case_page_fetched": "2026-12-10"
     },
     "27-RC-400934": {
       "case_number": "27-RC-400934",
@@ -40050,6 +40089,36 @@
         "Weinberg, Roger & Rosenfeld"
       ],
       "case_page_fetched": "2026-12-10"
+    },
+    "01-RC-400955": {
+      "case_number": "01-RC-400955",
+      "employer": "Roger Williams Medical Center",
+      "case_url": "https://www.nlrb.gov/case/01-RC-400955",
+      "case_type": "RC",
+      "date_filed": "2026-12-10",
+      "status": "Open",
+      "location": "Providence, RI",
+      "region": "Region 01, Boston, Massachusetts",
+      "eligible_voters": 23,
+      "stage": "just_filed",
+      "sector": "Healthcare",
+      "union_counsel": [
+        "Law Firm of John M. Creane"
+      ],
+      "case_page_fetched": "2026-12-10"
+    },
+    "07-RC-400981": {
+      "case_number": "07-RC-400981",
+      "employer": "Continuum Services LLC",
+      "case_url": "https://www.nlrb.gov/case/07-RC-400981",
+      "case_type": "RC",
+      "date_filed": "2026-12-08",
+      "status": "Open",
+      "location": "Detroit, MI",
+      "region": "Region 07, Detroit, Michigan",
+      "eligible_voters": 15,
+      "stage": "just_filed",
+      "sector": "Other"
     }
   }
 }
