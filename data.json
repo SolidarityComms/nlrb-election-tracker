@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09 14:22:57",
-  "total_cases": 1889,
+  "last_updated": "2026-12-10 02:26:45",
+  "total_cases": 1894,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -1568,17 +1568,24 @@
       "employer": "Winter Sports, Inc. d/b/a Whitefish Mountain Resort",
       "case_url": "https://www.nlrb.gov/case/19-RM-386179",
       "case_type": "RM",
+      "tally_date": "2026-12-08",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-05-01",
       "status": "Open",
       "location": "Whitefish, MT",
       "region": "Region 19, Seattle, Washington",
       "eligible_voters": 2,
-      "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Williams Weese Pepple & Ferguson, PC"
-      ],
-      "case_page_fetched": "2026-10-13"
+      "votes_against": 0,
+      "ballots_counted": 2,
+      "void_ballots": 0,
+      "votes_for": 2,
+      "union": "United Mountain Workers, Communication Workers of America Local 7781",
+      "union_to_certify": "United Mountain Workers, Communication Workers of America Local 7781",
+      "unit_description": "All full-time and regular part-time dispatchers employed by the Employer at its Whitefish, Montana Facility; excluding all other employees, employees represented by a labor organization, and guards and supervisors as defined in the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Security & Public Safety"
     },
     "19-RD-386247": {
       "case_number": "19-RD-386247",
@@ -11712,7 +11719,7 @@
       "union_counsel": [
         "Johnson & Krol, LLC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Neal, Gerber, & Eisenberg, LLP",
         "Neal, Gerber & Eisenberg LLP"
@@ -11771,7 +11778,7 @@
       "eligible_voters": 120,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Littler Mendelson P.C.",
         "Littler Mendelson, P.C."
@@ -15475,7 +15482,7 @@
       "eligible_voters": 45,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Dykema Gossett PLLC"
       ],
@@ -15664,7 +15671,7 @@
       "union_counsel": [
         "California Nurses Association, National Nurses United"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "July 22 2026"
     },
     "03-RC-388911": {
@@ -16426,7 +16433,7 @@
       "union_counsel": [
         "Pyle Rome Ehrenberg PC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "28-RC-389248": {
       "case_number": "28-RC-389248",
@@ -16723,7 +16730,7 @@
       "union_counsel": [
         "United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFL-CIO, CLC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Dentons Cohen & Grigsby P.C."
       ],
@@ -18723,7 +18730,7 @@
       "union_counsel": [
         "Law Office of Stephen Goldblatt, P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "20-RD-390241": {
       "case_number": "20-RD-390241",
@@ -18903,7 +18910,7 @@
       "union_counsel": [
         "Trivella & Forte, LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "LaRosa Law Firm"
       ],
@@ -19157,7 +19164,7 @@
       "eligible_voters": 130,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "31-RC-390401": {
       "case_number": "31-RC-390401",
@@ -19255,7 +19262,7 @@
       "eligible_voters": 87,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ]
@@ -19496,7 +19503,7 @@
       "union_counsel": [
         "Schwartz, Steinsapir, Dohrmann & Sommers LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Jackson Lewis, P.C.",
         "Jackson Lewis P.C.",
@@ -19516,7 +19523,7 @@
       "eligible_voters": 129,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Roetzel & Andress, LPA"
       ]
@@ -20408,7 +20415,7 @@
       "union_counsel": [
         "Willig, Williams & Davidson"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "August 21 2026"
     },
     "29-RC-391174": {
@@ -21618,7 +21625,7 @@
       "union_counsel": [
         "Patterson Harkavy LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "August 25 2026"
     },
     "05-RC-391721": {
@@ -22145,7 +22152,7 @@
         "Nixon Peabody LLP",
         "Nixon Peabody, LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "union_counsel": [
         "National Right to Work Legal Defense Foundation, Inc.",
         "c/o National Right to Work Legal Defense Foundation"
@@ -22942,7 +22949,7 @@
       "union_counsel": [
         "Patterson Harkavy LLP"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "05-RC-392347": {
       "case_number": "05-RC-392347",
@@ -22959,7 +22966,7 @@
       "union_counsel": [
         "Beins, Axelrod & Keating, P.C"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "National Labor Relations Advocates"
       ]
@@ -23016,7 +23023,7 @@
       "union_counsel": [
         "Beeson Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 11 2026"
     },
     "18-RD-392319": {
@@ -23353,7 +23360,7 @@
       "union_counsel": [
         "Altshuler Berzon LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 22 2026"
     },
     "13-RD-372800": {
@@ -23521,7 +23528,7 @@
       "union_counsel": [
         "Sweet and Associates, LLC"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Husch Blackwell LLP"
       ],
@@ -23987,7 +23994,7 @@
       "union_counsel": [
         "Amalgamated Transit Union, AFL-CIO"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Constangy Brooks Smith & Prophete"
       ]
@@ -24065,7 +24072,7 @@
       "eligible_voters": 58,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Ford Harrison LLP",
         "Ford & Harrison LLP"
@@ -24555,7 +24562,7 @@
       "employer_counsel": [
         "Fisher & Phillips LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 23 2026"
     },
     "32-RC-393137": {
@@ -24600,7 +24607,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "28-RC-393141": {
       "case_number": "28-RC-393141",
@@ -25516,7 +25523,7 @@
       "union_counsel": [
         "Pyle Rome Ehrenberg PC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "14-RC-393610": {
       "case_number": "14-RC-393610",
@@ -25533,7 +25540,7 @@
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "September 30 2026"
     },
     "01-RC-393624": {
@@ -25554,7 +25561,7 @@
       "union_counsel": [
         "Pyle Rome Ehrenberg PC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "25-RC-393626": {
       "case_number": "25-RC-393626",
@@ -25787,7 +25794,7 @@
       "eligible_voters": 500,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "FordHarrison LLP"
       ]
@@ -26883,7 +26890,7 @@
       "employer_counsel": [
         "NANESS CHAIET & NANESS"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "union_counsel": [
         "Kreisberg Maitland Mendelberg & O'Hearn, LLP"
       ]
@@ -27872,7 +27879,7 @@
       "eligible_voters": 340,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Mass General Brigham"
       ]
@@ -30579,7 +30586,7 @@
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich LLP",
         "Dowd, Bloch, Bennett, Cervone, Auerbach & Yokich, LLP"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "06-RC-396093": {
       "case_number": "06-RC-396093",
@@ -30620,7 +30627,7 @@
         "Gregory Moore Brooks Clark & Helton, PC",
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Securitas Security Services USA, Inc."
       ]
@@ -30757,7 +30764,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Spilman Thomas & Battle",
         "Spilman, Thomas & Battle, PLLC",
@@ -30955,7 +30962,7 @@
         "Littler Mendelson P.C.",
         "Littler Mendelson, P.C."
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "union_counsel": [
         "National Right to Work Legal Defense Foundation, Inc."
       ]
@@ -32214,7 +32221,7 @@
       "union_counsel": [
         "Gursky, Wiens & Shanley"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -32391,7 +32398,7 @@
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C."
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "18-RC-396838": {
       "case_number": "18-RC-396838",
@@ -32549,7 +32556,7 @@
       "eligible_voters": 126,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Blank Rome LLP"
       ]
@@ -32569,7 +32576,7 @@
       "union_counsel": [
         "O'Brien, Belland & Bushinsky, LLC"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "22-RC-396926": {
       "case_number": "22-RC-396926",
@@ -33745,7 +33752,7 @@
       "union_counsel": [
         "Beins, Axelrod & Keating, P.C"
       ],
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "19-RD-397515": {
       "case_number": "19-RD-397515",
@@ -33788,7 +33795,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "November 19 2026"
     },
     "04-RC-397516": {
@@ -34061,7 +34068,7 @@
       "eligible_voters": 270,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "union_counsel": [
         "McCarthy & Preece, PLLC"
       ]
@@ -34315,7 +34322,7 @@
       "employer_counsel": [
         "Dinsmore & Shohl LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "election_date": "November 19 2026"
     },
     "25-RC-395815": {
@@ -35599,7 +35606,7 @@
       "union_counsel": [
         "Rothman Rocco, LLP"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "First Student, Inc."
       ]
@@ -35822,7 +35829,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation"
       ],
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Jackson Lewis, P.C.",
         "Jackson Lewis P.C."
@@ -36439,7 +36446,7 @@
       "eligible_voters": 55,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "SKOLER, ABBOTT & PRESSER, P.C."
       ],
@@ -36641,7 +36648,7 @@
       "eligible_voters": 540,
       "stage": "just_filed",
       "sector": "Education",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Morgan, Brown & Joy, LLP"
       ],
@@ -37045,21 +37052,27 @@
     },
     "09-RC-398932": {
       "case_number": "09-RC-398932",
-      "employer": "LOCKHEED MARTIN",
+      "employer": "LOCKHEED MARTIN CORPORATION",
       "case_url": "https://www.nlrb.gov/case/09-RC-398932",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-09",
       "status": "Open",
       "location": "Lexington, KY",
       "region": "Region 09, Cincinnati, Ohio",
       "eligible_voters": 41,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Lockheed Martin Corporation"
-      ],
-      "case_page_fetched": "2026-12-09",
-      "election_date": "DECEMBER 8 2026"
+      "votes_against": 8,
+      "ballots_counted": 39,
+      "void_ballots": 0,
+      "votes_for": 31,
+      "union": "International Association of Machinist and Aerospace Workers, AFL-CIO",
+      "union_to_certify": "International Association of Machinist and Aerospace Workers, AFL-CIO",
+      "unit_description": "All full-time and regular part-time electrical technicians employed by the Employer at its Lexington, Kentucky facility; excluding all other employees, office clerical employees, professional employees, managerial employees, site managers, machinists, and guards and supervisors as defined in the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Manufacturing"
     },
     "03-RC-399013": {
       "case_number": "03-RC-399013",
@@ -37144,7 +37157,7 @@
       "eligible_voters": 260,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "BAIRD HOLM LLP"
       ],
@@ -37165,7 +37178,7 @@
       "eligible_voters": 260,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06"
+      "case_page_fetched": "2026-12-10"
     },
     "02-RC-398999": {
       "case_number": "02-RC-398999",
@@ -37375,18 +37388,24 @@
       "employer": "Vassar Brothers Medical Center",
       "case_url": "https://www.nlrb.gov/case/03-RC-399158",
       "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-13",
       "status": "Open",
       "location": "Poughkeepsie, NY",
       "region": "Region 03, Buffalo, New York",
       "eligible_voters": 8,
-      "stage": "just_filed",
-      "sector": "Healthcare",
-      "union_counsel": [
-        "Gladstein, Reif & Meginniss, LLP"
-      ],
-      "case_page_fetched": "2026-11-27",
-      "election_date": "December 09 2026"
+      "votes_against": 1,
+      "ballots_counted": 7,
+      "void_ballots": 0,
+      "votes_for": 6,
+      "union": "1199SEIU United Healthcare Workers East",
+      "union_to_certify": "1199SEIU United Healthcare Workers East",
+      "unit_description": "INCLUDED: All full-time, regular part-time, and per diem  employees employed by Vassar Brothers Medical Center at its acute care facility located at 45 Reade Place, Poughkeepsie, New York, in the classifications of unit coordinator and staffing coordinator, to join the existing bargaining unit currently represented by 1199SEIU United Healthcare Workers East. \nEXCLUDED: All confidential employees, managers, guards, supervisors as defined in the Act, and all other employees.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Healthcare"
     },
     "27-RC-399192": {
       "case_number": "27-RC-399192",
@@ -39050,7 +39069,7 @@
       "eligible_voters": 633,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
         "Felhaber Larson"
       ]
@@ -39067,13 +39086,15 @@
       "eligible_voters": 185,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-06",
+      "case_page_fetched": "2026-12-10",
       "employer_counsel": [
+        "Fisher & Phillips LLP",
         "Fisher & Phillips, LLP"
       ],
       "union_counsel": [
         "International Association of Machinists and Aerospace Workers, AFL-CIO (IAM Union)"
-      ]
+      ],
+      "election_date": "January 20 2027"
     },
     "04-RC-400350": {
       "case_number": "04-RC-400350",
@@ -39871,6 +39892,91 @@
       "eligible_voters": 17,
       "stage": "just_filed",
       "sector": "Other"
+    },
+    "06-RC-400901": {
+      "case_number": "06-RC-400901",
+      "employer": "Sports Media Technology",
+      "case_url": "https://www.nlrb.gov/case/06-RC-400901",
+      "case_type": "RC",
+      "date_filed": "2026-12-09",
+      "status": "Open",
+      "location": "Pittsburgh, PA",
+      "region": "Region 06, Pittsburgh, Pennsylvania",
+      "eligible_voters": 5,
+      "stage": "just_filed",
+      "sector": "Media & Entertainment"
+    },
+    "04-RD-400913": {
+      "case_number": "04-RD-400913",
+      "employer": "American Federation of Teachers",
+      "case_url": "https://www.nlrb.gov/case/04-RD-400913",
+      "case_type": "RD",
+      "date_filed": "2026-12-09",
+      "status": "Open",
+      "location": "Plymouth, PA",
+      "region": "Region 04, Philadelphia, Pennsylvania",
+      "eligible_voters": 4,
+      "stage": "just_filed",
+      "sector": "Education"
+    },
+    "29-RC-400891": {
+      "case_number": "29-RC-400891",
+      "employer": "Blue Bottle Coffee",
+      "case_url": "https://www.nlrb.gov/case/29-RC-400891",
+      "case_type": "RC",
+      "date_filed": "2026-12-09",
+      "status": "Open",
+      "location": "Brooklyn, NY",
+      "region": "Region 29, Brooklyn, New York",
+      "eligible_voters": 11,
+      "stage": "just_filed",
+      "sector": "Other"
+    },
+    "19-RC-325549": {
+      "case_number": "19-RC-325549",
+      "employer": "Bishop Automotive, Inc. D/B/A Bernie Bishop Mazda",
+      "case_url": "https://www.nlrb.gov/case/19-RC-325549",
+      "case_type": "RC",
+      "tally_date": "2026-12-09",
+      "tally_type": "Rerun",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2023-09-11",
+      "status": "Open",
+      "location": "Brookings, OR",
+      "region": "Region 19, Seattle, Washington",
+      "eligible_voters": 6,
+      "votes_against": 6,
+      "ballots_counted": 6,
+      "void_ballots": 0,
+      "union": "International Association of Machinists and Aerospace Workers, District Lodge W24, Affiliated with the International Association of Machinists and Aerospace Workers, AFL-CIO",
+      "unit_description": "All full-time and regular part-time Automotive Technicians and Detail Technicians employed by the Employer at its facility located in Brookings, Oregon; but excluding all managers, and guards and supervisors as defined by the Act.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Security & Public Safety"
+    },
+    "19-RC-399295": {
+      "case_number": "19-RC-399295",
+      "employer": "Skagit Valley Food Co-Op",
+      "case_url": "https://www.nlrb.gov/case/19-RC-399295",
+      "case_type": "RC",
+      "tally_date": "2026-12-08",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2026-11-13",
+      "status": "Open",
+      "location": "Mount Vernon, WA",
+      "region": "Region 19, Seattle, Washington",
+      "eligible_voters": 148,
+      "votes_against": 20,
+      "ballots_counted": 118,
+      "void_ballots": 0,
+      "votes_for": 98,
+      "union": "United Food and Commercial Workers Union, Local 3000, affiliated with the United Food and Commercial Workers International Union",
+      "union_to_certify": "United Food and Commercial Workers Union, Local 3000, affiliated with the United Food and Commercial Workers International Union",
+      "unit_description": "Included: All full time and regular part-time employees employed by the Employer at its facility located at 202 South 1st Street, Mount Vernon, WA 98273, including: Bakery Leads, Bakery Team Members, Beer and Wine Stewards, Cashier Team Members, Cashier Team Leads, Cheese Stewards, Cooks, Lead Cooks, Food Service Kitchen Team Members, Food Service Merchandisers, Food Service Team Leads, Food Service Team Members, Food Service Team Member \u2013 Dishwashers, Garden Team Members, Grocery \u2013 Dairy Specialists, Grocery \u2013 Bulk Specialists, Grocery Team Leads, Grocery Team Members, Grocery Team Member \u2013 Night Stockers, IT POS Assistants, Maintenance Leads, Maintenance Techs, Meat Department Team Members, Meat Department Leads, Mercantile Team Members, Merchandiser I, Merchandiser II, Packaging Coordinators, Prepared Foods Team Leads, Prepared Foods Team Members, Prepared Foods Team Member \u2013 Dishwashers, Produce Team Leads, Produce Team Members, and Wellness Team Members. \n\nExcluded: All Administrative Assistants, Department Managers, Directors, General Managers, Finance Department employees, Marketing Department employees, professional employees, office clerical employees, and guards and supervisors as defined by the Act.\n\nOthers Permitted to Vote Subject to Challenge: \nThe parties agree to allow employees working in the following job classifications to vote subject to challenge: \nBakery Supervisors, Cashier Supervisors, Food Service Supervisors, Grocery Supervisors, Maintenance Supervisors, Packaging Supervisors, Prepared Foods Supervisors, and Produce Supervisors.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Hospitality & Food Service"
     }
   }
 }
