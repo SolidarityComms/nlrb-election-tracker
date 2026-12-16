@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15 21:22:18",
-  "total_cases": 1928,
+  "last_updated": "2026-12-16 05:41:03",
+  "total_cases": 1931,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -325,7 +325,7 @@
       "eligible_voters": 80,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Littler Mendelson, PC"
       ]
@@ -412,7 +412,7 @@
         "Davis Wright Tremaine LLP",
         "Clement & Murphy, PLLC"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ]
@@ -432,7 +432,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Bond Schoeneck & King, PLLC"
       ]
@@ -475,7 +475,7 @@
       "union_counsel": [
         "National Labor Relations Advocates"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "October 8 2026"
     },
     "08-RD-386773": {
@@ -781,7 +781,7 @@
       "union_counsel": [
         "Beins, Axelrod & Keating, P.C"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "June 17 2026"
     },
     "04-RD-386551": {
@@ -802,7 +802,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "June 09 2026"
     },
     "01-RC-386392": {
@@ -843,7 +843,7 @@
       "union_counsel": [
         "International Association of EMT's and Paramedics, IAEP/NAGE"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "16-RC-386526": {
       "case_number": "16-RC-386526",
@@ -918,7 +918,7 @@
       "employer_counsel": [
         "Faegre Drinker Biddle & Reath LLP"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "32-RC-386435": {
       "case_number": "32-RC-386435",
@@ -958,7 +958,7 @@
       "union_counsel": [
         "Stanford Fagan LLC"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "June 17 2026"
     },
     "27-RC-386487": {
@@ -1342,21 +1342,24 @@
       "employer": "Didlake, Inc.",
       "case_url": "https://www.nlrb.gov/case/05-RC-386204",
       "case_type": "RC",
+      "tally_date": "2026-12-15",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-05-01",
       "status": "Open",
       "location": "Virginia Beach, VA",
       "region": "Region 05, Baltimore, Maryland",
-      "eligible_voters": 96,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Sheppard Mullin Richter & Hampton, LLP"
-      ],
-      "union_counsel": [
-        "Murphy Anderson, PLLC",
-        "Murphy Anderson PLLC"
-      ],
-      "case_page_fetched": "2026-12-12"
+      "eligible_voters": 86,
+      "votes_against": 2,
+      "ballots_counted": 43,
+      "void_ballots": 1,
+      "votes_for": 41,
+      "union": "Public Service Employee Local Union 572, affiliated with Laborers\u2019 International Union of North America",
+      "union_to_certify": "Public Service Employee Local Union 572, affiliated with Laborers\u2019 International Union of North America",
+      "unit_description": "Included: All full-time and regular part-time Janitors, Lead Worker - Janitors, Team Leader - Janitors, and Floor Machine Operators who are deemed disabled under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act and employed by the Employer at the Naval Air Station Oceana and Dam Neck Annex in Virginia Beach, Virginia.  \n\nExcluded: All other employees, non-disabled employees, office clerical employees, salespersons, professional employees, managerial employees, guards and supervisors as defined in the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Security & Public Safety"
     },
     "01-RD-386098": {
       "case_number": "01-RD-386098",
@@ -1395,7 +1398,7 @@
         "Hirsch Roberts Weinstein, LLP",
         "Hirsch Roberts Weinstein LLP"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "16-RC-386212": {
       "case_number": "16-RC-386212",
@@ -1637,7 +1640,7 @@
       "union_counsel": [
         "Sweet and Associates, LLC"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "June 11 2026"
     },
     "10-RC-386144": {
@@ -1880,7 +1883,7 @@
         "Maine State Nurses Association/National Nurses Organizing Committee/National Nurses United, AFL-CIO",
         "California Nurses Association/National Nurses United and American Federation of Labor-Congress of Industrial Organizations (AFL-CIO)"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "07-RC-386483": {
       "case_number": "07-RC-386483",
@@ -2217,7 +2220,7 @@
       "union_counsel": [
         "Rothman Rocco LLP"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "28-RC-385773": {
       "case_number": "28-RC-385773",
@@ -2279,7 +2282,7 @@
         "Gregory Moore Brooks Clark & Helton, PC",
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "19-RC-384252": {
       "case_number": "19-RC-384252",
@@ -11086,7 +11089,7 @@
       "eligible_voters": 73,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "McNees Wallace & Nurick, LLC"
       ]
@@ -11165,7 +11168,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "32-RM-385001": {
       "case_number": "32-RM-385001",
@@ -12064,7 +12067,7 @@
         "Prime Healthcare",
         "Littler Mendelson, P.C."
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "union_counsel": [
         "National Nurses Organizing Committee - Missouri/National Nurses United (NNOC-MO/NNU)"
       ]
@@ -13636,7 +13639,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "19-RC-387828": {
       "case_number": "19-RC-387828",
@@ -13813,7 +13816,7 @@
       "union_counsel": [
         "Rothner, Segall & Greenstone"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Atkinson, Andelson, Loya, Ruud & Romo"
       ]
@@ -14086,7 +14089,7 @@
       "union_counsel": [
         "United Electrical, Radio and Machine Workers of America (UE)"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "19-RC-384608": {
       "case_number": "19-RC-384608",
@@ -14646,7 +14649,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Epstein Becker & Green, P.C."
       ]
@@ -16018,7 +16021,7 @@
         "Gregory Moore Brooks Clark & Helton, PC",
         "International Union, Security, Police and Fire Professionals of America (SPFPA)"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "10-RC-389059": {
       "case_number": "10-RC-389059",
@@ -17533,7 +17536,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "September 09 2026",
       "employer_counsel": [
         "Student Transportation of America"
@@ -17642,7 +17645,7 @@
       "eligible_voters": 81,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Mass General Brigham Home Care, Inc.",
         "Littler Mendelson, P.C.",
@@ -18393,7 +18396,7 @@
       "employer_counsel": [
         "Lockheed Martin Corporation"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "28-RC-390142": {
       "case_number": "28-RC-390142",
@@ -21327,7 +21330,7 @@
       "employer_counsel": [
         "Cozen O'Connor"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "13-RC-372880": {
       "case_number": "13-RC-372880",
@@ -22298,7 +22301,7 @@
       "eligible_voters": 325,
       "stage": "just_filed",
       "sector": "Hospitality & Food Service",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Kamer Zucker & Abbott",
         "Kamer Zucker Abbott"
@@ -22849,7 +22852,7 @@
       "union_counsel": [
         "McCracken, Stemerman & Holsberry, LLP"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Ballard Rosenberg Golper & Savitt, LLP"
       ]
@@ -24840,7 +24843,7 @@
         "Universal Protection Service, LLC D/B/A Allied Universal Security Services",
         "Martenson, Hasbrouck & Simon LLP"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "union_counsel": [
         "Nunley Wheelock PC"
       ]
@@ -25117,7 +25120,7 @@
       "eligible_voters": 260,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -25283,7 +25286,7 @@
       "eligible_voters": 275,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ]
@@ -27724,7 +27727,7 @@
         "International Union, Security, Police and Fire Professionals of America (SPFPA)",
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Martenson Hasbrouck & Simon, LLP",
         "Martenson, Hasbrouck & Simon LLP"
@@ -29028,7 +29031,7 @@
       "union_counsel": [
         "UNITED AUTO WORKERS INTERNATIONAL UNION"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "19-RC-395342": {
       "case_number": "19-RC-395342",
@@ -30120,7 +30123,7 @@
       "union_counsel": [
         "Gregory, Moore, Brooks, Clark & Helton, P.C."
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Davis Wright Tremaine LLP"
       ],
@@ -31493,7 +31496,7 @@
       "employer_counsel": [
         "Marr Jones & Wang, LLP"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "election_date": "November 4 2026"
     },
     "19-RC-396568": {
@@ -32623,20 +32626,23 @@
       "employer": "Amazon Data Services Inc.",
       "case_url": "https://www.nlrb.gov/case/05-RC-396919",
       "case_type": "RC",
+      "tally_date": "2026-12-15",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-10-13",
       "status": "Open",
       "location": "Fort Belvoir, VA",
       "region": "Region 05, Baltimore, Maryland",
-      "eligible_voters": 38,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Hunton Andrews Kurth LLP"
-      ],
-      "case_page_fetched": "2026-12-14",
-      "union_counsel": [
-        "Fuiman Mogila LLP"
-      ]
+      "eligible_voters": 69,
+      "votes_against": 45,
+      "ballots_counted": 60,
+      "void_ballots": 0,
+      "votes_for": 15,
+      "union": "International Union of Operating Engineers, Local 99 a/w International Union of Operating Engineers",
+      "unit_description": "All full-time and regular part-time engineering operations technicians and chief engineers employed by the Employer at the data center facilities 50, 51, 54, 60 and 64; but excluding all managerial employees, professional employees, clerical employees, guards, and supervisors as defined in the Act.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Security & Public Safety"
     },
     "08-RC-396923": {
       "case_number": "08-RC-396923",
@@ -33073,7 +33079,7 @@
       "eligible_voters": 150,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Zum Transportation Service",
         "Zum Services, Inc."
@@ -33258,7 +33264,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation, Inc."
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "18-RC-397194": {
       "case_number": "18-RC-397194",
@@ -35093,7 +35099,7 @@
         "Schwartz, Steinsapir, Dohrmann, & Sommers, LLP",
         "Schwartz, Steinsapir, Dohrmann & Sommers LLP"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart PC",
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C.",
@@ -35115,7 +35121,7 @@
       "union_counsel": [
         "Schwartz, Steinsapir, Dohrmann & Sommers LLP"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart PC",
         "Ogletree, Deakins, Nash, Smoak & Stewart, P.C.",
@@ -35184,7 +35190,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "29-RC-398008": {
       "case_number": "29-RC-398008",
@@ -36103,7 +36109,7 @@
       "union_counsel": [
         "SCHWARTZ HANNUM PC"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "14-RC-398487": {
       "case_number": "14-RC-398487",
@@ -37215,7 +37221,7 @@
       "union_counsel": [
         "Deuterman Law Group"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "14-RD-399049": {
       "case_number": "14-RD-399049",
@@ -37763,7 +37769,7 @@
       "union_counsel": [
         "Wohlner Kaplon Culter Halford Rosenfeld & Levy"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "13-RC-399361": {
       "case_number": "13-RC-399361",
@@ -37783,7 +37789,7 @@
       "union_counsel": [
         "Teamsters Local 743"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "32-RC-399401": {
       "case_number": "32-RC-399401",
@@ -38134,20 +38140,26 @@
     },
     "21-RC-399582": {
       "case_number": "21-RC-399582",
-      "employer": "Verve Coffee Roasters",
+      "employer": "Verve, LLC",
       "case_url": "https://www.nlrb.gov/case/21-RC-399582",
       "case_type": "RC",
+      "tally_date": "2026-12-15",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-18",
       "status": "Open",
       "location": "Los Angeles, CA",
       "region": "Region 21, Los Angeles, California",
-      "eligible_voters": 24,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Hill, Farrer & Burrill LLP"
-      ],
-      "case_page_fetched": "2026-12-14"
+      "eligible_voters": 25,
+      "votes_against": 12,
+      "ballots_counted": 23,
+      "void_ballots": 0,
+      "votes_for": 10,
+      "union": "United Food and Commercial Workers Local 770",
+      "unit_description": "Included: All full-time, and regular part-time Baristas, Shift Leads, Prep Cooks, Line Cooks, Dishwashers, Register Operators employed by the Employer at its facility currently located at 500 Mateo Street, Los Angeles, California.\n\nExcluded: All other employees, office clerical employees, professional employees, managerial employees, guards, and supervisors defined in the Act.",
+      "outcome": "union_lost",
+      "stage": "tally_issued",
+      "sector": "Hospitality & Food Service"
     },
     "32-RC-383994": {
       "case_number": "32-RC-383994",
@@ -38268,7 +38280,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Winston & Strawn LLP"
       ]
@@ -38360,7 +38372,7 @@
       "eligible_voters": 400,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-12",
+      "case_page_fetched": "2026-12-16",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
@@ -40400,7 +40412,7 @@
       "union_counsel": [
         "CWA District 1 Legal Department"
       ],
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16"
     },
     "12-RC-401054": {
       "case_number": "12-RC-401054",
@@ -40542,7 +40554,10 @@
       "eligible_voters": 77,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-12"
+      "case_page_fetched": "2026-12-16",
+      "employer_counsel": [
+        "Miller Canfield"
+      ]
     },
     "19-RC-398271": {
       "case_number": "19-RC-398271",
@@ -40596,11 +40611,7 @@
       "region": "Region 09, Cincinnati, Ohio",
       "eligible_voters": 33,
       "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Herzfeld, Suetholz, Gastel, Leniski & Wall, PLLC"
-      ],
-      "case_page_fetched": "2026-12-15"
+      "sector": "Other"
     },
     "12-RD-401242": {
       "case_number": "12-RD-401242",
@@ -40663,11 +40674,7 @@
       "region": "Region 01, Boston, Massachusetts",
       "eligible_voters": 20,
       "stage": "just_filed",
-      "sector": "Other",
-      "union_counsel": [
-        "Pyle Rome Ehrenberg PC"
-      ],
-      "case_page_fetched": "2026-12-15"
+      "sector": "Other"
     },
     "10-RD-401297": {
       "case_number": "10-RD-401297",
@@ -40680,11 +40687,7 @@
       "region": "Region 10, Atlanta, Georgia",
       "eligible_voters": 11,
       "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Littler Mendelson, P.C."
-      ],
-      "case_page_fetched": "2026-12-15"
+      "sector": "Other"
     },
     "12-RC-401302": {
       "case_number": "12-RC-401302",
@@ -40697,8 +40700,7 @@
       "region": "Region 12, Tampa, Florida",
       "eligible_voters": 48,
       "stage": "just_filed",
-      "sector": "Other",
-      "case_page_fetched": "2026-12-15"
+      "sector": "Other"
     },
     "16-RC-401305": {
       "case_number": "16-RC-401305",
@@ -40728,7 +40730,7 @@
       "union_counsel": [
         "National Right to Work Legal Defense Foundation, Inc."
       ],
-      "case_page_fetched": "2026-12-15"
+      "case_page_fetched": "2026-12-16"
     },
     "14-RC-401369": {
       "case_number": "14-RC-401369",
@@ -40742,7 +40744,7 @@
       "eligible_voters": 92,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-15"
+      "case_page_fetched": "2026-12-16"
     },
     "03-RC-401314": {
       "case_number": "03-RC-401314",
@@ -40755,8 +40757,68 @@
       "region": "Region 03, Buffalo, New York",
       "eligible_voters": 13,
       "stage": "just_filed",
-      "sector": "Other",
-      "case_page_fetched": "2026-12-15"
+      "sector": "Other"
+    },
+    "21-RC-401372": {
+      "case_number": "21-RC-401372",
+      "employer": "Starbucks Corporation",
+      "case_url": "https://www.nlrb.gov/case/21-RC-401372",
+      "case_type": "RC",
+      "date_filed": "2026-12-15",
+      "status": "Open",
+      "location": "San Diego, CA",
+      "region": "Region 21, Los Angeles, California",
+      "eligible_voters": 10,
+      "stage": "just_filed",
+      "sector": "Other"
+    },
+    "05-RC-384563": {
+      "case_number": "05-RC-384563",
+      "employer": "Didlake, Inc.",
+      "case_url": "https://www.nlrb.gov/case/05-RC-384563",
+      "case_type": "RC",
+      "tally_date": "2026-12-15",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2026-04-09",
+      "status": "Open",
+      "location": "Portsmouth, VA",
+      "region": "Region 05, Baltimore, Maryland",
+      "eligible_voters": 95,
+      "votes_against": 2,
+      "ballots_counted": 69,
+      "void_ballots": 0,
+      "votes_for": 67,
+      "union": "Public Service Employee Local Union 572, affiliated with Laborers\u2019 International Union of North America",
+      "union_to_certify": "Public Service Employee Local Union 572, affiliated with Laborers\u2019 International Union of North America",
+      "unit_description": "Included: All full-time and regular part-time Janitors, Lead Worker - Janitors, Team Leader - Janitors, and Floor Machine Operators who are deemed disabled under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act and employed by the Employer at the Norfolk Naval Shipyard in Portsmouth, Virginia.\n\nExcluded: All other employees, non-disabled employees, office clerical employees, salespersons, professional employees, managerial employees, guards and supervisors as defined in the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Security & Public Safety"
+    },
+    "21-RC-399282": {
+      "case_number": "21-RC-399282",
+      "employer": "Tri-City Medical Center Corporation",
+      "case_url": "https://www.nlrb.gov/case/21-RC-399282",
+      "case_type": "RC",
+      "tally_date": "2026-12-14",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2026-11-13",
+      "status": "Open",
+      "location": "Oceanside, CA",
+      "region": "Region 21, Los Angeles, California",
+      "eligible_voters": 25,
+      "votes_against": 3,
+      "ballots_counted": 19,
+      "void_ballots": 0,
+      "votes_for": 16,
+      "union": "United Nurses Associations of California/Union of Health Care Professionals",
+      "union_to_certify": "United Nurses Associations of California/Union of Health Care Professionals",
+      "unit_description": "Included: All full-time, regular part-time, and per diem pharmacists, pharmacist-clinical coordinators, infectious disease pharmacists, clinical oncology pharmacists, and dieticians who provide for in-patients and are employed by the Employer at its facilities currently located 4002 Vista Way, Oceanside California and 3617 Vista Way, Oceanside, California.\n\nExcluded: All other employees, office clerical employees, managerial employees, guards, and supervisors as defined in the Act.\n\nAlso eligible to vote are all employees in the unit who have worked an average of four (4) hours or more per week during the 13 weeks immediately preceding the eligibility date for the election",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Healthcare"
     }
   }
 }
