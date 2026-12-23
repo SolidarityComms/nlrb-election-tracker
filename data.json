@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23 08:29:53",
-  "total_cases": 1968,
+  "last_updated": "2026-12-23 18:45:47",
+  "total_cases": 1974,
   "cases": {
     "19-RC-386928": {
       "case_number": "19-RC-386928",
@@ -761,7 +761,7 @@
       "employer_counsel": [
         "Jackson Lewis P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "05-RC-386579": {
       "case_number": "05-RC-386579",
@@ -1460,7 +1460,7 @@
         "CWA District 1 Legal Department",
         "Communications Workers of America"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "June 04 2026"
     },
     "32-RC-386136": {
@@ -12170,7 +12170,7 @@
       "union_counsel": [
         "Perera & Fedele"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ],
@@ -12224,7 +12224,7 @@
       "eligible_voters": 14,
       "stage": "just_filed",
       "sector": "Transportation & Logistics",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Nyemaster Goode, P.C."
       ]
@@ -13444,7 +13444,7 @@
       "union_counsel": [
         "Quinn, Connor, Weaver, Davies and Rouco LLP"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "June 30 2026"
     },
     "18-RD-387742": {
@@ -13523,7 +13523,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Littler Mendelson P.C.",
         "Littler Mendelson, P.C."
@@ -14592,7 +14592,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Construction & Utilities",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Downs Rachlin Martin PLLC"
       ]
@@ -14831,7 +14831,7 @@
       "union_counsel": [
         "Youtz & Valdez, P.C."
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "July 9 2026"
     },
     "18-RC-388425": {
@@ -14850,7 +14850,7 @@
         "Ogletree Deakins Nash Smoak & Stewart, PC",
         "Ogletree Deakins"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "July 08 2026"
     },
     "09-RC-388430": {
@@ -15108,7 +15108,7 @@
       "union_counsel": [
         "Colleran O'Hara & Mills LLP"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "18-RC-388563": {
       "case_number": "18-RC-388563",
@@ -15376,7 +15376,7 @@
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "15-RC-388656": {
       "case_number": "15-RC-388656",
@@ -17349,7 +17349,7 @@
       "union_counsel": [
         "Sethi Orchid Miner LLP"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "19-RC-389507": {
       "case_number": "19-RC-389507",
@@ -21103,7 +21103,7 @@
       "union_counsel": [
         "Colleran, O\u2019Hara & Mills, LLP"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "19-RC-391429": {
       "case_number": "19-RC-391429",
@@ -21822,7 +21822,7 @@
       "union_counsel": [
         "Spear Wilderman, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "12-RC-391766": {
       "case_number": "12-RC-391766",
@@ -22428,7 +22428,7 @@
       "union_counsel": [
         "Law Office of Robert S. Giolito PC"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Littler Mendelson, P.C."
       ],
@@ -23010,7 +23010,7 @@
       "eligible_voters": 14,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Foley & Lardner LLP"
       ]
@@ -23742,7 +23742,7 @@
       "employer_counsel": [
         "Sullivan & Ward, P.C."
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "September 03 2026"
     },
     "20-RC-392723": {
@@ -23783,7 +23783,7 @@
         "Beeson Tayer & Bodine",
         "Beeson, Tayer & Bodine"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Arnold & Porter Kaye Scholer LLP",
         "Arnold & Porter Kaye Scholar LLP"
@@ -24268,7 +24268,7 @@
         "Littler Mendelson, PC",
         "Littler Mendelson, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "32-RC-393063": {
       "case_number": "32-RC-393063",
@@ -24552,7 +24552,7 @@
       "union_counsel": [
         "Ogletree, Deakins, Nash, Smoak & Stewart, PC"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "02-RC-393140": {
       "case_number": "02-RC-393140",
@@ -24776,7 +24776,7 @@
       "union_counsel": [
         "Wohlner Kaplon Cutler Halford Rosenfeld & Levy"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Enterprise Holdings"
       ],
@@ -25145,7 +25145,7 @@
       "union_counsel": [
         "International Brotherhood of Teamsters, Local 175"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "SEPTEMBER 24 2026"
     },
     "13-RC-393401": {
@@ -26079,7 +26079,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Littler Mendelson, PC",
         "Littler Mendelson, P.C."
@@ -26484,7 +26484,7 @@
         "Gursky, Wiens and Stanley",
         "Gursky Weins & Shanley"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "04-RC-394004": {
       "case_number": "04-RC-394004",
@@ -27689,7 +27689,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "October 15 2026"
     },
     "31-RC-394590": {
@@ -28855,7 +28855,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Luper Neilenthal and Logan"
       ]
@@ -29538,7 +29538,7 @@
       "union_counsel": [
         "O'Donoghue & O'Donoghue, LLP"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "election_date": "October 29 2026"
     },
     "04-RC-395591": {
@@ -29723,7 +29723,7 @@
       "union_counsel": [
         "Pyle Rome Ehrenberg PC"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "25-RC-390920": {
       "case_number": "25-RC-390920",
@@ -29852,7 +29852,7 @@
       "union_counsel": [
         "Luper Neilenthal and Logan"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "19-RC-395743": {
       "case_number": "19-RC-395743",
@@ -30079,7 +30079,7 @@
       "union_counsel": [
         "Gilbert & Sackman, a Law Corporation"
       ],
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Mitchell Silberberg & Knupp LLP"
       ],
@@ -30397,7 +30397,7 @@
       "employer_counsel": [
         "Holland & Hart, LLP"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "05-RD-396025": {
       "case_number": "05-RD-396025",
@@ -32470,7 +32470,7 @@
       "union_counsel": [
         "Deats, Durst & Owen, PLLC"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "20-RC-396876": {
       "case_number": "20-RC-396876",
@@ -35729,7 +35729,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Taft Stettinius & Hollister LLP"
       ],
@@ -36224,7 +36224,7 @@
         "Mitchell, Silberberg & Knupp LLP",
         "Roger Williams Medical Center"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "07-RC-398482": {
       "case_number": "07-RC-398482",
@@ -36721,7 +36721,7 @@
       "union_counsel": [
         "Barnard Iglitzin & Lavitt LLP"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "03-RC-398721": {
       "case_number": "03-RC-398721",
@@ -37998,22 +37998,24 @@
       "employer": "Starbucks Corporation",
       "case_url": "https://www.nlrb.gov/case/10-RC-399457",
       "case_type": "RC",
+      "tally_date": "2026-12-22",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-11-17",
       "status": "Open",
       "location": "Fort Oglethorpe, GA",
       "region": "Region 10, Atlanta, Georgia",
-      "eligible_voters": 18,
-      "stage": "just_filed",
-      "sector": "Other",
-      "employer_counsel": [
-        "Littler Mendelson, P.C."
-      ],
-      "union_counsel": [
-        "Quinn, Connor, Weaver, Davies and Rouco LLP",
-        "Quinn, Connor, Weaver, Davies & Rouco"
-      ],
-      "case_page_fetched": "2026-12-22",
-      "election_date": "December 22 2026"
+      "eligible_voters": 20,
+      "votes_against": 4,
+      "ballots_counted": 17,
+      "void_ballots": 0,
+      "votes_for": 13,
+      "union": "Workers United a/w SEIU",
+      "union_to_certify": "Workers United a/w SEIU",
+      "unit_description": "Included: All full-time and regular part-time baristas and shift supervisors employed at\nthe coffeehouse located at 3008 Battlefield Parkway, Fort Oglethorpe, Georgia.\n\nExcluded: All store managers, assistant store managers, office clericals, guards, and\nsupervisors as defined by the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Hospitality & Food Service"
     },
     "07-RC-399480": {
       "case_number": "07-RC-399480",
@@ -38396,7 +38398,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Jackson Lewis P.C."
       ]
@@ -39599,12 +39601,23 @@
       "employer": "Crosby Street Transit, LLC, subsidiary of Via Transit",
       "case_url": "https://www.nlrb.gov/case/32-RC-400378",
       "case_type": "RC",
+      "tally_date": "2026-12-23",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
       "date_filed": "2026-12-01",
       "status": "Open",
       "location": "Tulare, CA",
       "region": "Region 32, Oakland, California",
       "eligible_voters": 2,
-      "stage": "just_filed",
+      "votes_against": 0,
+      "ballots_counted": 2,
+      "void_ballots": 0,
+      "votes_for": 2,
+      "union": "Teamsters Local 517",
+      "union_to_certify": "Teamsters Local 517",
+      "unit_description": "All full-time and regular part-time road maintenance workers employed by the Employer at or from its facility located at 25430 Rd 140, Tulare, CA 93274; excluding employees already represented by a labor organization, confidential employees, office clerical employees, guards, and supervisors as defined by the Act.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
       "sector": "Transportation & Logistics"
     },
     "28-RC-400389": {
@@ -40463,7 +40476,7 @@
       "eligible_voters": 15,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "Taft Stettinius & Hollister LLP"
       ]
@@ -40647,7 +40660,7 @@
       "eligible_voters": 16,
       "stage": "just_filed",
       "sector": "Other",
-      "case_page_fetched": "2026-12-19",
+      "case_page_fetched": "2026-12-23",
       "employer_counsel": [
         "McDermott Will & Schulte LLP"
       ]
@@ -40670,7 +40683,7 @@
       "union_counsel": [
         "Oxfeld & Cohen, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "01-RC-377065": {
       "case_number": "01-RC-377065",
@@ -41293,7 +41306,7 @@
       "union_counsel": [
         "Weinberg, Roger & Rosenfeld"
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "09-RC-401546": {
       "case_number": "09-RC-401546",
@@ -41388,7 +41401,10 @@
       "union_counsel": [
         "Robert M. Cheverie & Associates, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23",
+      "employer_counsel": [
+        "Gordon Rees Scully Mansukhani LLP"
+      ]
     },
     "29-RC-401666": {
       "case_number": "29-RC-401666",
@@ -41408,7 +41424,7 @@
       "union_counsel": [
         "Levy Ratner, P.C."
       ],
-      "case_page_fetched": "2026-12-19"
+      "case_page_fetched": "2026-12-23"
     },
     "10-RC-401665": {
       "case_number": "10-RC-401665",
@@ -41576,6 +41592,12 @@
       "eligible_voters": 950,
       "stage": "just_filed",
       "sector": "Healthcare",
+      "employer_counsel": [
+        "Stevens & Lee, P.C."
+      ],
+      "union_counsel": [
+        "McDonald Lamond Canzoneri LLC"
+      ],
       "case_page_fetched": "2026-12-23"
     },
     "21-RC-401896": {
@@ -41590,7 +41612,7 @@
       "eligible_voters": 100,
       "stage": "just_filed",
       "sector": "Healthcare",
-      "case_page_fetched": "2026-12-22"
+      "case_page_fetched": "2026-12-23"
     },
     "08-RC-401890": {
       "case_number": "08-RC-401890",
@@ -41616,7 +41638,15 @@
       "region": "Region 15, New Orleans, Louisiana",
       "eligible_voters": 20,
       "stage": "just_filed",
-      "sector": "Other"
+      "sector": "Other",
+      "employer_counsel": [
+        "Littler Mendelson, P.C."
+      ],
+      "union_counsel": [
+        "Quinn, Connor, Weaver, Davies and Rouco LLP",
+        "Quinn, Connor, Weaver, Davies & Rouco LLP"
+      ],
+      "case_page_fetched": "2026-12-23"
     },
     "13-RC-401937": {
       "case_number": "13-RC-401937",
@@ -41644,6 +41674,98 @@
       "eligible_voters": 6,
       "stage": "just_filed",
       "sector": "Other"
+    },
+    "01-RC-401996": {
+      "case_number": "01-RC-401996",
+      "employer": "Rhode Island Nurses Institute Middle College Charter School (RINI)",
+      "case_url": "https://www.nlrb.gov/case/01-RC-401996",
+      "case_type": "RC",
+      "date_filed": "2026-12-23",
+      "status": "Open",
+      "location": "Providence, RI",
+      "region": "Region 01, Boston, Massachusetts",
+      "eligible_voters": 42,
+      "stage": "just_filed",
+      "sector": "Healthcare",
+      "case_page_fetched": "2026-12-23"
+    },
+    "16-RC-401982": {
+      "case_number": "16-RC-401982",
+      "employer": "Dallas Comedy Club",
+      "case_url": "https://www.nlrb.gov/case/16-RC-401982",
+      "case_type": "RC",
+      "date_filed": "2026-12-22",
+      "status": "Open",
+      "location": "Dallas, TX",
+      "region": "Region 16, Fort Worth, Texas",
+      "eligible_voters": 30,
+      "stage": "just_filed",
+      "sector": "Other",
+      "case_page_fetched": "2026-12-23"
+    },
+    "19-RC-402004": {
+      "case_number": "19-RC-402004",
+      "employer": "Tabor Bread Bakehouse",
+      "case_url": "https://www.nlrb.gov/case/19-RC-402004",
+      "case_type": "RC",
+      "date_filed": "2026-12-22",
+      "status": "Open",
+      "location": "Portland, OR",
+      "region": "Region 19, Seattle, Washington",
+      "eligible_voters": 27,
+      "stage": "just_filed",
+      "sector": "Other",
+      "case_page_fetched": "2026-12-23"
+    },
+    "14-RC-401980": {
+      "case_number": "14-RC-401980",
+      "employer": "KMIZ",
+      "case_url": "https://www.nlrb.gov/case/14-RC-401980",
+      "case_type": "RC",
+      "date_filed": "2026-12-22",
+      "status": "Open",
+      "location": "Columbia, MO",
+      "region": "Region 14, Saint Louis, Missouri",
+      "eligible_voters": 8,
+      "stage": "just_filed",
+      "sector": "Other"
+    },
+    "18-RD-402016": {
+      "case_number": "18-RD-402016",
+      "employer": "Sioux City Engineering",
+      "case_url": "https://www.nlrb.gov/case/18-RD-402016",
+      "case_type": "RD",
+      "date_filed": "2026-12-21",
+      "status": "Open",
+      "location": "Sioux City, IA",
+      "region": "Region 18, Minneapolis, Minnesota",
+      "eligible_voters": 8,
+      "stage": "just_filed",
+      "sector": "Technology & Professional"
+    },
+    "22-RC-394785": {
+      "case_number": "22-RC-394785",
+      "employer": "White Cap, L.P.",
+      "case_url": "https://www.nlrb.gov/case/22-RC-394785",
+      "case_type": "RC",
+      "tally_date": "2026-12-23",
+      "tally_type": "Initial",
+      "ballot_type": "Single Labor Organization",
+      "date_filed": "2026-09-11",
+      "status": "Open",
+      "location": "Mountainside, NJ",
+      "region": "Region 22, Newark, New Jersey",
+      "eligible_voters": 35,
+      "votes_against": 5,
+      "ballots_counted": 32,
+      "void_ballots": 1,
+      "votes_for": 26,
+      "union": "International Brotherhood of Teamsters Local 863",
+      "union_to_certify": "International Brotherhood of Teamsters Local 863",
+      "unit_description": "INCLUDED: All full-time and regular part-time drivers employed by the Employer in the following six New Jersey branches:\n(1) 1511 Tonnelle Avenue, North Bergen, NJ; (2) 203 Mill Road, Edison, NJ; (3) 799 Edwards Road, Parsippany, NJ; (4) 287 Cheesequake Road, Parlin, NJ; (5) 301 Hartle Street, Sayreville, NJ; and (6) 103 Somogyi Court, South Plainfield, NJ.\n\nEXCLUDED: All office clerical employees, confidential employees, drivers employed by the Employer at branches other than the six listed above, managerial employees, guards, professional employees and supervisors as defined in the Act, and all other employees.",
+      "outcome": "union_won",
+      "stage": "tally_issued",
+      "sector": "Transportation & Logistics"
     }
   }
 }
